@@ -414,7 +414,7 @@ $("#year").textContent = new Date().getFullYear();
 const FORM_ENDPOINT = "https://formspree.io/f/mqpbpvdr";
 
 /* Paste your booking page (Calendly, Cal.com, Google Calendar...) here and a "Book a call" button appears. */
-const BOOKING_URL = "";
+const BOOKING_URL = "https://calendly.com/yjain2529/free-20-minute-workflow-audit";
 $$("[data-book]").forEach(a => { if (BOOKING_URL) { a.href = BOOKING_URL; a.target = "_blank"; a.rel = "noopener"; a.hidden = false; } });
 
 /* buttons marked data-type pre-select that project type in the form */
