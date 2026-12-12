@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9b8f5"/><stop offset="1" stop-color="#a9d6ff"/></linearGradient>
+  <pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fff" fill-opacity=".6"/></pattern></defs>
+  <rect width="800" height="500" fill="url(#bg)"/><rect width="800" height="500" fill="url(#d)"/>
+  <rect x="190" y="40" width="420" height="420" rx="26" fill="#fff" stroke="#14120f" stroke-width="3"/>
+  <path d="M190 66a26 26 0 0 1 26-26H584a26 26 0 0 1 26 26V100H190Z" fill="#14120f"/>
+  <circle cx="232" cy="70" r="20" fill="#b79cf0" stroke="#fff" stroke-width="3"/>
+  <rect x="222" y="63" width="20" height="14" rx="4" fill="#fff"/><circle cx="228" cy="70" r="2.6" fill="#14120f"/><circle cx="236" cy="70" r="2.6" fill="#14120f"/>
+  <rect x="266" y="62" width="110" height="12" rx="6" fill="#fff" fill-opacity=".85"/><circle cx="578" cy="70" r="6" fill="#2ecc71"/>
+  <!-- user bubble -->
+  <g><rect x="360" y="124" width="220" height="52" rx="20" fill="#14120f"/><rect x="380" y="144" width="150" height="10" rx="5" fill="#fff" fill-opacity=".85"/></g>
+  <!-- bot bubbles -->
+  <g><rect x="220" y="196" width="260" height="84" rx="20" fill="#efe9ff"/>
+  <rect x="240" y="216" width="200" height="10" rx="5" fill="#14120f" fill-opacity=".6"/><rect x="240" y="238" width="150" height="10" rx="5" fill="#14120f" fill-opacity=".6"/><rect x="240" y="256" width="100" height="10" rx="5" fill="#14120f" fill-opacity=".35"/></g>
+  <g><rect x="220" y="298" width="150" height="48" rx="20" fill="#efe9ff"/><circle cx="262" cy="322" r="7" fill="#b79cf0"/><circle cx="295" cy="322" r="7" fill="#b79cf0" fill-opacity=".7"/><circle cx="328" cy="322" r="7" fill="#b79cf0" fill-opacity=".4"/></g>
+  <!-- quick replies -->
+  <g font-size="15" font-weight="700" fill="#14120f"><rect x="220" y="366" width="110" height="34" rx="17" fill="#ffd86b"/><text x="275" y="388" text-anchor="middle">Pricing</text>
+  <rect x="342" y="366" width="130" height="34" rx="17" fill="#bfe8c9"/><text x="407" y="388" text-anchor="middle">Book a call</text></g>
+  <!-- input -->
+  <rect x="214" y="412" width="372" height="34" rx="17" fill="#f2efe8"/><rect x="232" y="425" width="120" height="8" rx="4" fill="#14120f" fill-opacity=".3"/><circle cx="566" cy="429" r="12" fill="#14120f"/><path d="M561 429h10m-4-4l4 4-4 4" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- sparkles -->
+  <g fill="#fff"><path d="M110 150l10 28 28 10-28 10-10 28-10-28-28-10 28-10Z"/><path d="M680 330l7 20 20 7-20 7-7 20-7-20-20-7 20-7Z"/><path d="M130 380l5 14 14 5-14 5-5 14-5-14-14-5 14-5Z" fill-opacity=".8"/></g>
+</svg>

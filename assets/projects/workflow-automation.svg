@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#bfe8c9"/></linearGradient>
+  <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".55"/></pattern></defs>
+  <rect width="800" height="500" fill="url(#bg)"/><rect width="800" height="500" fill="url(#g)"/>
+  <!-- connectors -->
+  <g fill="none" stroke="#14120f" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10">
+    <path d="M222 250H300"/><path d="M440 250H500C540 250 540 150 580 150"/><path d="M440 250H500C540 250 540 350 580 350"/>
+  </g>
+  <g stroke="#14120f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M296 242l8 8-8 8"/><path d="M572 142l8 8-8 8"/><path d="M572 342l8 8-8 8"/></g>
+  <!-- trigger -->
+  <g><rect x="60" y="205" width="162" height="90" rx="20" fill="#fff" stroke="#14120f" stroke-width="3"/>
+  <circle cx="102" cy="250" r="22" fill="#a9d6ff"/><path d="M95 250l5 6 10-12" stroke="#14120f" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="136" y="236" width="70" height="10" rx="5" fill="#14120f" fill-opacity=".7"/><rect x="136" y="256" width="48" height="9" rx="4.5" fill="#14120f" fill-opacity=".3"/></g>
+  <!-- middle -->
+  <g><rect x="300" y="195" width="140" height="110" rx="22" fill="#b79cf0" stroke="#14120f" stroke-width="3"/>
+  <g transform="translate(370 250)"><circle r="26" fill="#14120f"/><circle r="10" fill="#b79cf0"/><g fill="#14120f"><rect x="-5" y="-38" width="10" height="14" rx="3"/><rect x="-5" y="24" width="10" height="14" rx="3"/><rect x="-38" y="-5" width="14" height="10" rx="3"/><rect x="24" y="-5" width="14" height="10" rx="3"/></g></g></g>
+  <!-- outputs -->
+  <g><rect x="580" y="105" width="170" height="90" rx="20" fill="#fff" stroke="#14120f" stroke-width="3"/><rect x="600" y="128" width="46" height="46" rx="12" fill="#ffd86b"/><path d="M611 143h24M611 151h24M611 159h14" stroke="#14120f" stroke-width="3" stroke-linecap="round"/>
+  <rect x="660" y="132" width="70" height="10" rx="5" fill="#14120f" fill-opacity=".7"/><rect x="660" y="152" width="48" height="9" rx="4.5" fill="#14120f" fill-opacity=".3"/></g>
+  <g><rect x="580" y="305" width="170" height="90" rx="20" fill="#fff" stroke="#14120f" stroke-width="3"/><rect x="600" y="328" width="46" height="46" rx="12" fill="#ffb7a1"/><rect x="609" y="341" width="28" height="20" rx="3" fill="none" stroke="#14120f" stroke-width="3"/><path d="M609 343l14 10 14-10" fill="none" stroke="#14120f" stroke-width="3"/>
+  <rect x="660" y="332" width="70" height="10" rx="5" fill="#14120f" fill-opacity=".7"/><rect x="660" y="352" width="48" height="9" rx="4.5" fill="#14120f" fill-opacity=".3"/></g>
+  <!-- done chip -->
+  <g transform="translate(60 380)"><rect width="150" height="40" rx="20" fill="#14120f"/><circle cx="24" cy="20" r="8" fill="#2ecc71"/><text x="42" y="26" font-size="16" font-weight="700" fill="#fff">Automated</text></g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5c6e8"/><stop offset="1" stop-color="#b9a8f0"/></linearGradient>
+  <pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fff" fill-opacity=".55"/></pattern></defs>
+  <rect width="800" height="500" fill="url(#bg)"/><rect width="800" height="500" fill="url(#d)"/>
+  <!-- stage chips -->
+  <g font-size="16" font-weight="700" fill="#14120f">
+    <rect x="60" y="52" width="120" height="38" rx="19" fill="#fff"/><text x="120" y="76" text-anchor="middle">Order</text>
+    <rect x="340" y="52" width="120" height="38" rx="19" fill="#fff"/><text x="400" y="76" text-anchor="middle">Pack</text>
+    <rect x="620" y="52" width="120" height="38" rx="19" fill="#14120f"/><text x="680" y="76" text-anchor="middle" fill="#fff">Dispatch</text>
+  </g>
+  <g stroke="#14120f" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"><path d="M185 71H335"/><path d="M465 71H615"/></g>
+  <!-- diamond on cushion -->
+  <g transform="translate(130 250)"><ellipse cx="0" cy="92" rx="84" ry="18" fill="#14120f" fill-opacity=".15"/>
+  <path d="M-84 70c0-22 28-34 84-34s84 12 84 34c0 14-28 24-84 24s-84-10-84-24Z" fill="#ff8a65" stroke="#14120f" stroke-width="3"/>
+  <path d="M-46-28l-22 34 68 62 68-62-22-34Z" fill="#a9d6ff" stroke="#14120f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M-68 6h136M-22-28l-14 34 36 62M22-28l14 34-36 62M-22-28L0 6l22-34" fill="none" stroke="#14120f" stroke-width="2.5" stroke-linejoin="round"/></g>
+  <!-- gift box -->
+  <g transform="translate(400 250)"><ellipse cx="0" cy="112" rx="90" ry="14" fill="#14120f" fill-opacity=".15"/>
+  <rect x="-80" y="-10" width="160" height="110" rx="10" fill="#ffd86b" stroke="#14120f" stroke-width="3"/>
+  <rect x="-90" y="-40" width="180" height="40" rx="10" fill="#fff" stroke="#14120f" stroke-width="3"/>
+  <rect x="-12" y="-40" width="24" height="140" fill="#ff8a65" stroke="#14120f" stroke-width="3"/>
+  <path d="M0-40c-26-34-60-18-44 0M0-40c26-34 60-18 44 0" fill="none" stroke="#14120f" stroke-width="3"/></g>
+  <!-- truck -->
+  <g transform="translate(600 280)"><ellipse cx="80" cy="82" rx="110" ry="12" fill="#14120f" fill-opacity=".15"/>
+  <rect x="0" y="0" width="118" height="70" rx="10" fill="#fff" stroke="#14120f" stroke-width="3"/>
+  <path d="M118 20h34c8 0 14 4 18 12l10 20v18H118Z" fill="#bfe8c9" stroke="#14120f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M130 28h24l10 20h-34Z" fill="#fff" stroke="#14120f" stroke-width="2.5"/>
+  <path d="M40 20l18 14-18 14-18-14Z" fill="#a9d6ff" stroke="#14120f" stroke-width="2.5" stroke-linejoin="round"/>
+  <g fill="#14120f"><circle cx="34" cy="78" r="14"/><circle cx="148" cy="78" r="14"/></g><g fill="#fff"><circle cx="34" cy="78" r="5"/><circle cx="148" cy="78" r="5"/></g></g>
+  <!-- stock bars -->
+  <g transform="translate(70 410)"><rect width="660" height="52" rx="16" fill="#fff" fill-opacity=".92" stroke="#14120f" stroke-width="3"/>
+  <g fill="#14120f" fill-opacity=".55"><rect x="24" y="14" width="90" height="10" rx="5"/><rect x="24" y="30" width="60" height="8" rx="4" fill-opacity=".3"/></g>
+  <rect x="190" y="18" width="260" height="16" rx="8" fill="#e6e1d6"/><rect x="190" y="18" width="180" height="16" rx="8" fill="#2ecc71"/>
+  <rect x="490" y="12" width="150" height="28" rx="14" fill="#ffd86b"/><rect x="508" y="22" width="90" height="8" rx="4" fill="#14120f" fill-opacity=".7"/></g>
+</svg>
