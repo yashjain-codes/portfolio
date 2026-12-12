@@ -255,3 +255,6 @@ input:focus,textarea:focus,select:focus{border-color:var(--accent);box-shadow:0 
   .job-head{flex-wrap:wrap}.resume-card{padding:32px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.footer p a{border-bottom:2px solid var(--accent);color:var(--ink)}
