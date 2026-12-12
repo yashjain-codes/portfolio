@@ -118,16 +118,108 @@ grid.innerHTML = PROJECTS.map((p, i) => `
     </div>
   </article>`).join("");
 
+/* ---------- showcase: drag, snap, parallax, counter ---------- */
+const track = grid, pad2 = n => String(n).padStart(2, "0");
+const visibleCards = () => $$(".proj:not(.hide)");
+let dragging = false, wasDragged = false;
+
+function update() {
+  const cards = visibleCards(), isGrid = track.classList.contains("grid");
+  const tl = track.getBoundingClientRect().left, vw = document.documentElement.clientWidth;
+  let first = -1, last = -1;
+  cards.forEach((c, i) => {
+    const left = c.offsetLeft - track.scrollLeft + tl, w = c.offsetWidth;
+    const seen = Math.min(left + w, vw) - Math.max(left, 0);
+    const full = isGrid || seen >= w - 3;
+    c.classList.toggle("peek", !full);
+    if (full) { if (first < 0) first = i; last = i; }
+    c.style.setProperty("--px", isGrid ? "0px" : (-((left + w / 2 - vw / 2) / vw) * 46).toFixed(1) + "px");
+  });
+  const max = track.scrollWidth - track.clientWidth, x = track.scrollLeft;
+  $("#barfill").style.width = (max > 0 ? Math.min(100, x / max * 100) : 100) + "%";
+  $("#prev").disabled = x <= 2; $("#next").disabled = x >= max - 2;
+  const n = cards.length;
+  $("#count").innerHTML = isGrid || first < 0 ? `<b>${pad2(n)}</b> projects`
+    : `<b>${pad2(first + 1)}${last > first ? "–" + pad2(last + 1) : ""}</b> / ${pad2(n)}`;
+}
+let ticking = false;
+const queueUpdate = () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; update(); }); } };
+track.addEventListener("scroll", queueUpdate, { passive: true });
+addEventListener("resize", queueUpdate);
+
+const edge = () => parseFloat(getComputedStyle(track).paddingLeft) || 0;
+function snapNear(projected) {
+  let best = null, bd = 1e9;
+  visibleCards().forEach(c => { const d = Math.abs(c.offsetLeft - edge() - projected); if (d < bd) { bd = d; best = c; } });
+  if (best) track.scrollTo({ left: best.offsetLeft - edge(), behavior: "smooth" });
+}
+const step = () => { const c = visibleCards()[0]; return c ? c.offsetWidth + 22 : 300; };
+$("#prev").addEventListener("click", () => track.scrollBy({ left: -step(), behavior: "smooth" }));
+$("#next").addEventListener("click", () => track.scrollBy({ left: step(), behavior: "smooth" }));
+track.addEventListener("keydown", e => {
+  if (e.key === "ArrowRight") { e.preventDefault(); track.scrollBy({ left: step(), behavior: "smooth" }); }
+  if (e.key === "ArrowLeft") { e.preventDefault(); track.scrollBy({ left: -step(), behavior: "smooth" }); }
+});
+
+/* mouse drag with a little momentum (touch uses native swipe) */
+let sx = 0, sl = 0, lastX = 0, lastT = 0, vel = 0, pressed = false;
+track.addEventListener("dragstart", e => e.preventDefault());
+track.addEventListener("pointerdown", e => {
+  if (e.pointerType !== "mouse" || e.button !== 0 || track.classList.contains("grid")) return;
+  pressed = true; sx = lastX = e.clientX; sl = track.scrollLeft; lastT = performance.now(); vel = 0;
+});
+addEventListener("pointermove", e => {
+  if (!pressed) return;
+  const dx = e.clientX - sx;
+  if (!dragging && Math.abs(dx) > 5) { dragging = true; track.classList.add("drag"); }
+  if (!dragging) return;
+  const now = performance.now(), dt = Math.max(1, now - lastT);
+  vel = .8 * vel + .2 * ((e.clientX - lastX) / dt); lastX = e.clientX; lastT = now;
+  track.scrollLeft = sl - dx;
+});
+addEventListener("pointerup", () => {
+  if (!pressed) return; pressed = false;
+  if (dragging) {
+    dragging = false; wasDragged = true; setTimeout(() => wasDragged = false, 0);
+    track.classList.toggle("drag", false);
+    snapNear(track.scrollLeft - vel * 260);
+  }
+});
+track.addEventListener("click", e => { if (wasDragged) { e.preventDefault(); e.stopPropagation(); } }, true);
+
+/* entrance animation replay */
+function replay() {
+  visibleCards().forEach((c, i) => {
+    c.classList.toggle("pop", false); void c.offsetWidth;
+    c.style.setProperty("--pd", Math.min(i, 6) * .07 + "s"); c.classList.add("pop");
+  });
+}
+
 $("#filters").addEventListener("click", (e) => {
   const b = e.target.closest("button"); if (!b) return;
   $$("#filters button").forEach(x => x.classList.toggle("on", x === b));
   const f = b.dataset.f;
   $$(".proj").forEach(c => { c.classList.toggle("hide", f !== "all" && !c.dataset.cat.split(" ").includes(f)); c.classList.add("in"); });
+  track.scrollTo({ left: 0, behavior: "auto" });
+  replay(); update();
 });
+
+$("#viewToggle").addEventListener("click", () => {
+  const g = track.classList.toggle("grid");
+  $("#showbar").classList.toggle("is-grid", g);
+  $("#viewToggle").textContent = g ? "Back to showcase ↔" : "Show all ▦";
+  $("#viewToggle").setAttribute("aria-pressed", g);
+  track.scrollLeft = 0; $$(".proj").forEach(c => c.classList.add("in"));
+  replay(); update();
+});
+update();
+$$(".thumb img").forEach(i => i.addEventListener("load", queueUpdate));
+document.fonts && document.fonts.ready.then(queueUpdate);
 
 /* 3D tilt on project cards */
 $$(".proj").forEach(c => {
   c.addEventListener("mousemove", e => {
+    if (dragging) return;
     const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
     c.style.transform = `perspective(900px) rotateY(${x * 7}deg) rotateX(${-y * 7}deg) translateY(-4px)`;
   });

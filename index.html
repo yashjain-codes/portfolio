@@ -188,7 +188,13 @@
     <button data-f="gis">GIS</button>
     <button data-f="ai">AI &amp; ML</button>
   </div>
-  <div class="projects" id="projects"></div>
+  <div class="projects" id="projects" tabindex="0" role="region" aria-label="Projects: drag, swipe or use arrow keys to browse"></div>
+  <div class="showbar reveal" id="showbar">
+    <div class="count" id="count"></div>
+    <div class="bar"><i id="barfill"></i></div>
+    <div class="arrows"><button id="prev" aria-label="Previous projects">&larr;</button><button id="next" aria-label="Next projects">&rarr;</button></div>
+    <button class="view-toggle" id="viewToggle" aria-pressed="false">Show all &#9638;</button>
+  </div>
 </section>
 
 <!-- SERVICES -->
