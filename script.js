@@ -15,19 +15,19 @@ const PROJECTS = [
   { t: "Company Admin Platform", cat: ["enterprise"], tag: "Enterprise · Triton", img: "admin-platform.svg",
     d: "Built from scratch the complete admin side used across all of the company's products, and maintain it today.",
     s: ["Admin panel", "Enterprise", "Full-stack"] },
-  { t: "AeroLOPA — Aircraft Seat Maps", cat: ["enterprise"], tag: "React · Aviation", img: "aerolopa.jpg",
+  { t: "AeroLOPA — Aircraft Seat Maps", cat: ["enterprise"], tag: "React · Aviation", img: "aerolopa.webp",
     d: "Designed and built the platform from the ground up: product design, working demo and the first production release, in React. Interactive airline and aircraft seat maps for travellers choosing where to sit.",
     s: ["React", "Product design", "Frontend", "Production launch"], live: "https://www.aerolopa.com/" },
-  { t: "Floccare.ai", cat: ["enterprise", "ai"], tag: "AI · Healthcare", img: "floccare.png",
+  { t: "Floccare.ai", cat: ["enterprise", "ai"], tag: "AI · Healthcare", img: "floccare.webp",
     d: "AI-driven healthcare platform for doctors, patients and researchers — real-time chat, secure medical data sharing and predictive analytics, deployed on AWS.",
     s: ["React", "Node", "Express", "MongoDB", "Python", "TensorFlow", "AWS"], live: "https://www.floccare.ai/" },
-  { t: "Univoc Foundation Edtech Platform", cat: ["enterprise"], tag: "Edtech · LMS", img: "Univoc.png",
+  { t: "Univoc Foundation Edtech Platform", cat: ["enterprise"], tag: "Edtech · LMS", img: "univoc.webp",
     d: "Scalable learning platform with online courses, live classes, role-based access, interactive quizzes, progress tracking and secure video streaming.",
     s: ["Django", "React", "PostgreSQL", "AWS S3"], live: "https://univoc.co.in/" },
-  { t: "Warehouse Management System", cat: ["enterprise"], tag: "Enterprise", img: "warehouse.png",
+  { t: "Warehouse Management System", cat: ["enterprise"], tag: "Enterprise", img: "warehouse.webp",
     d: "Real-time inventory and logistics with barcode scanning, automated order processing and analytics dashboards. Dockerised for easy scaling.",
     s: ["Angular", "Node", "MySQL", "Docker", "AWS EC2"], live: "https://vyaparapp.in/free/inventory-management-software/warehouse" },
-  { t: "Smart Invoice Generator", cat: ["enterprise"], tag: "SaaS", img: "smart-invoice-generator.webp",
+  { t: "Smart Invoice Generator", cat: ["enterprise"], tag: "SaaS", img: "smart-invoice.webp",
     d: "Professional invoices with automated calculations, client management, tax computation, email delivery and PDF export.",
     s: ["Vue", "Node", "MongoDB", "jsPDF"], live: "https://vyaparapp.in/invoice-generator" },
 ];
@@ -97,7 +97,7 @@ const toast = (m) => { const t = $("#toast"); t.textContent = m; t.classList.add
 const grid = $("#projects");
 grid.innerHTML = PROJECTS.map((p, i) => `
   <article class="proj reveal" style="--d:${(i % 3) * .08}s" data-cat="${p.cat.join(" ")}">
-    <div class="thumb">${p.img ? `<img loading="lazy" src="${IMG + p.img}" alt="${p.t}" onerror="this.remove()">` : `<span class="ph">${p.t.split(" — ")[0]}</span>`}<span class="tag">${p.tag}</span></div>
+    <div class="thumb">${p.img ? `<img ${i < 3 ? `loading="eager"${i === 0 ? ' fetchpriority="high"' : ""}` : 'loading="lazy"'} decoding="async" width="800" height="500" src="${IMG + p.img}" alt="${p.t}" onerror="this.remove()">` : `<span class="ph">${p.t.split(" — ")[0]}</span>`}<span class="tag">${p.tag}</span></div>
     <div class="proj-body">
       <h3>${p.t}</h3>
       ${p.d ? `<p>${p.d}</p>` : ""}
