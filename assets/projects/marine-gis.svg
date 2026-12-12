@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe6ff"/><stop offset="1" stop-color="#b9a8f0"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#sea)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <!-- depth contours -->
+  <g fill="none" stroke="#5b86c7" stroke-opacity=".55" stroke-width="2">
+    <path d="M60 330C130 250 230 270 300 220C370 170 470 200 540 150C610 100 700 130 760 90"/>
+    <path d="M40 380C130 300 250 330 330 280C410 230 520 260 600 205C670 158 730 190 780 150"/>
+    <path d="M30 430C140 350 270 390 360 340C450 290 570 320 650 265C710 224 760 250 790 215"/>
+  </g>
+  <g fill="#5b86c7" fill-opacity=".18" stroke="#5b86c7" stroke-opacity=".5" stroke-width="1.5">
+    <path d="M300 380C340 340 420 350 450 390C480 430 430 470 370 465C310 460 270 420 300 380Z"/>
+    <path d="M335 395C360 375 405 380 420 402C436 425 410 445 375 442C342 439 318 415 335 395Z" fill-opacity=".25"/>
+  </g>
+  <!-- land -->
+  <path d="M0 0H330C360 40 340 80 300 100C260 120 270 170 220 185C170 200 120 170 90 200C60 230 70 280 0 300Z" fill="#f4e8d2" stroke="#d3bf98" stroke-width="3"/>
+  <path d="M0 0H250C270 30 250 60 215 78C180 96 185 130 140 140C100 150 60 125 30 150C15 162 10 190 0 200Z" fill="#e6d4b2" opacity=".7"/>
+  <!-- route -->
+  <path d="M330 120C400 150 430 210 510 230C580 248 620 210 690 250" fill="none" stroke="#14120f" stroke-width="4" stroke-dasharray="4 12" stroke-linecap="round"/>
+  <g fill="#fff" stroke="#14120f" stroke-width="4"><circle cx="330" cy="120" r="10"/><circle cx="510" cy="230" r="10"/><circle cx="690" cy="250" r="10"/></g>
+  <!-- buoys -->
+  <g><circle cx="455" cy="330" r="9" fill="#ff8a65"/><circle cx="455" cy="330" r="16" fill="none" stroke="#ff8a65" stroke-opacity=".5" stroke-width="3"/>
+     <circle cx="580" cy="370" r="9" fill="#ffd86b"/><circle cx="580" cy="370" r="16" fill="none" stroke="#ffd86b" stroke-opacity=".7" stroke-width="3"/></g>
+  <!-- compass -->
+  <g transform="translate(700 410)"><circle r="44" fill="#fff" fill-opacity=".85" stroke="#14120f" stroke-width="3"/>
+    <path d="M0-34L9 0L0 34L-9 0Z" fill="#14120f"/><path d="M0-34L9 0H-9Z" fill="#ff8a65"/>
+    <text y="-48" text-anchor="middle" font-size="16" font-weight="700" fill="#14120f">N</text></g>
+  <!-- online / offline chips -->
+  <g transform="translate(430 40)">
+    <rect width="150" height="44" rx="22" fill="#fff"/><circle cx="26" cy="22" r="8" fill="#2ecc71"/><text x="46" y="28" font-size="18" font-weight="700" fill="#14120f">Online</text>
+  </g>
+  <g transform="translate(600 40)">
+    <rect width="150" height="44" rx="22" fill="#14120f"/><circle cx="26" cy="22" r="8" fill="#ffd86b"/><text x="46" y="28" font-size="18" font-weight="700" fill="#fff">Offline</text>
+  </g>
+</svg>

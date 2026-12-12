@@ -1,1243 +1,270 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <!-- Google Tag Manager -->
-  <script>(function (w, d, s, l, i) {
-      w[l] = w[l] || []; w[l].push({
-        'gtm.start':
-          new Date().getTime(), event: 'gtm.js'
-      }); var f = d.getElementsByTagName(s)[0],
-        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-    })(window, document, 'script', 'dataLayer', 'GTM-5BB8W2X');</script>
-  <!-- End Google Tag Manager -->
-  <link rel="icon" type="image/png" href="/favicon.png" />
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-  <title>Yash Jain - Full Stack Developer | AI & Web Development Expert</title>
-  <meta name="description"
-    content="software Developer ,Full Stack Developer and Web Developer with expertise in React, Node.js, Django, python, Tornado ,Mongodb ,SQL ,JavaScript and AI integration for innovative web solutions. Explore my portfolio projects and achievements." />
-  <meta property="og:title" content="Yash Jain - Full Stack Developer" />
-  <meta property="og:description" content="Explore my projects in AI, healthcare tech, and web development." />
-  <meta property="og:image"
-    content="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoGetRwWd_vVINqbAJlN9LgVpT6LJmAQFgjg&s" />
-  <meta property="og:url" content="https://yash-jain-web-developer-mern-developer.github.io/portfolio/" />
-  <meta property="og:type" content="website" />
-
-  <!-- Google Fonts -->
-  <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
-    rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet">
-  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
-  <link href="assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/venobox/venobox.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-
-
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-169007209-3"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-
-    gtag('config', 'UA-169007209-3');
-  </script>
-
-  <script type="application/ld+json">
-    {
-      "@context": "http://schema.org",
-      "@type": "Person",
-      "name": "Yash Jain",
-      "jobTitle": "Full Stack Developer",
-      "url": "https://yash-jain-web-developer-mern-developer.github.io/portfolio/",
-      "sameAs": [
-        "https://www.linkedin.com/in/yashjainwebdevloper/",
-        "https://github.com/your-github"
-      ],
-      "alumniOf": "Kiet Group of Institutions",
-      "knowsAbout": ["Java", "Python", "AI", "React", "Django", "Node.js", "JavaScript", "Expressjs", "MongoDB", "SQL"]
-    }
-  </script>
-
-  <!-- =======================================================
-  * Template Name: Personal - v2.1.0
-  * Template URL: https://bootstrapmade.com/personal-free-resume-bootstrap-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yash Jain — Enterprise Software Engineer · ASP.NET Core · React · GIS · AI</title>
+<meta name="claude:search" content="Personal portfolio website of a full-stack enterprise software engineer. Scroll through a hero, selected client projects with filters, services, an experience timeline, a draggable skills playground and a contact form. Warm off-white design with serif accents, pastel cards, dark mode and a floating pill navigation. Also known as a developer portfolio or freelance landing page.">
+<meta name="description" content="Yash Jain is an Enterprise Software Engineer and Full-Stack Developer building scalable web apps, GIS platforms and AI-powered products with ASP.NET Core, C#, React, PostgreSQL, Python and AWS. Available for freelance client projects.">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
+<div class="progress" id="progress"></div>
+<div class="cursor-glow" id="glow"></div>
 
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5BB8W2X" height="0" width="0"
-      style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) -->
-  <!-- ======= Header ======= -->
-  <header id="header" class="header-tops">
+<!-- top pills -->
+<header class="topbar">
+  <a class="pill pill-green" href="#contact"><span class="dot"></span> Taking on client projects</a>
+  <div class="topbar-right">
+    <button class="pill icon-pill" id="theme" aria-label="Toggle dark mode">◐</button>
+    <button class="pill pill-mail" id="copyMail" title="Click to copy">✉ yjain2529@gmail.com</button>
+  </div>
+</header>
 
-    <div class="container">
+<!-- floating nav -->
+<nav class="dock" id="dock">
+  <a href="#work">Work</a>
+  <a href="#services">Services</a>
+  <a href="#experience">Journey</a>
+  <a href="#skills">Stack</a>
+  <a href="#contact">Contact</a>
+  <a class="btn-dark" href="#contact">Hire me ↗</a>
+</nav>
 
-      <h1><a href="index.html">Yash Jain</a></h1>
-      <h2 style="color:#fff">I'm <span class="typing" style="color:#12D640"></span></h2>
-      <nav class="nav-menu d-none d-lg-block">
-        <ul>
-          <li class="active"><a href="#header"> <span>Home</span></a></li>
-          <li><a href="#about"><span>About</span></a></li>
-          <li><a href="#education"> <span>Education</span></a></li>
-          <li><a href="#experience"> <span>Experience</span></a></li>
-          <!--          <li><a href="#projects"> <span>Projects</span></a></li>-->
-          <li><a href="#portfolio"> <span>Projects</span></a></li>
-          <li><a href="#skills"> <span>Skills</span></a></li>
-          <li><a href="https://drive.google.com/file/d/1Bho2lGlCUM9bFD5IYdvYLB6NMWks3ow2/view?usp=sharing"
-              target="_blank"> <span>Resume</span></a></li>
-          <!-- <li><a href="#links"> <span>Resume & Links</span></a></li> -->
-          <li><a href="#contacts"> <span>Contact</span></a></li>
+<main>
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="grid-bg"></div>
+  <div class="float f1">⚛️</div>
+  <div class="float f2">🚀</div>
+  <div class="float f3"><span class="planet"></span></div>
+  <div class="float f4">🤖</div>
+  <div class="float f5">{ }</div>
+  <div class="float f6">⚡</div>
 
-        </ul>
-      </nav><!-- .nav-menu -->
+  <h1 class="hero-title">Hi, I'm <em>Yash!</em></h1>
+  <p class="hero-sub">I build <span id="rotator" class="rot">full-stack apps</span><span class="caret">|</span></p>
 
-      <div class="social-links">
-        <a href="https://www.linkedin.com/in/yashjainwebdevloper/" target="_blank" class="linkedin"><i
-            class="bx bxl-linkedin"></i></a>
-        <a href="https://github.com/yash-jain-web-developer-mern-developer" target="_blank" class="github"><i
-            class="bx bxl-github"></i></a>
-        <a href="mailto:yjain2529@gmail.com" target="_blank" class="google"><i class="bx bxl-google"></i></a>
-
-      </div>
-
+  <div class="hero-stage">
+    <div class="marquee big"><div class="track">
+      <span>FULL STACK</span><span>& AI</span><span>FULL STACK</span><span>& AI</span>
+      <span>FULL STACK</span><span>& AI</span><span>FULL STACK</span><span>& AI</span>
+    </div></div>
+    <div class="avatar" id="avatar">
+      <img src="profile.jpg" alt="Yash Jain" onerror="this.style.display='none'">
+      <span class="avatar-fallback">YJ</span>
     </div>
-  </header><!-- End Header -->
+  </div>
 
-  <!-- ======= About Section ======= -->
-  <section id="about" class="about">
+  <p class="hero-note">Enterprise Software Engineer at <b>Triton Software</b> with 2+ years across enterprise apps, GIS, aviation, AI and SaaS. Need a reliable engineer to design and ship your product? <a href="#contact">Start a project</a>.</p>
+  <div class="scroll-hint">scroll ↓</div>
+</section>
 
-    <!-- ======= About Me ======= -->
-    <div class="about-me container">
+<!-- TRUSTED -->
+<section class="logos reveal">
+  <p class="eyebrow">Worked with these teams &amp; companies</p>
+  <div class="marquee"><div class="track slow">
+    <span>Triton Software</span><span>Univoc Foundation</span><span>Myraa Technologies</span><span>Ministry of Housing &amp; Urban Affairs</span>
+    <span>Triton Software</span><span>Univoc Foundation</span><span>Myraa Technologies</span><span>Ministry of Housing &amp; Urban Affairs</span>
+    <span>Triton Software</span><span>Univoc Foundation</span><span>Myraa Technologies</span><span>Ministry of Housing &amp; Urban Affairs</span>
+    <span>Triton Software</span><span>Univoc Foundation</span><span>Myraa Technologies</span><span>Ministry of Housing &amp; Urban Affairs</span>
+  </div></div>
+</section>
 
-      <div class="section-title">
-        <h2>About</h2>
+<!-- STATS -->
+<section class="stats reveal">
+  <div class="stat"><b data-count="2" data-plus>0</b><span>years in production software</span></div>
+  <div class="stat"><b data-count="8" data-plus>0</b><span>products &amp; projects shipped</span></div>
+  <div class="stat"><b data-count="4">0</b><span>teams &amp; companies</span></div>
+  <div class="stat"><b data-count="100" data-plus>0</b><span>UI screens designed</span></div>
+</section>
+
+<!-- ABOUT -->
+<section class="about section" id="about">
+  <div class="section-head reveal">
+    <span class="chip">About</span>
+    <h2>Software that's built to <em>scale</em>,<br>and built around your business.</h2>
+  </div>
+  <div class="bento">
+    <article class="card bio reveal">
+      <p>I'm an <b>Enterprise Software Engineer</b> who designs, builds and scales production-grade software across <b>enterprise applications, GIS, aviation, AI and SaaS</b>. In 2+ years I've worked the full lifecycle: system design and database architecture, backend and frontend, cloud deployment and production support.</p>
+      <p>At <b>Triton Software</b> I lead architectural modernisation of GIS platforms, build cross-platform QGIS desktop apps and enterprise web apps with ASP.NET Core, C# and React, and automate GeoServer administration. Before that, as one of the <b>founding engineers at Myraa Technologies</b>, I helped build an AI-powered healthcare platform from the ground up.</p>
+      <p>I've also led freelance projects and worked directly with clients, turning complex business requirements into <i>reliable, scalable software.</i></p>
+    </article>
+    <article class="card info reveal">
+      <h3>Quick facts</h3>
+      <ul>
+        <li><span>📍</span> Delhi NCR, India</li>
+        <li><span>💼</span> Software Engineer @ Triton</li>
+        <li><span>🎓</span> B.Tech CSE · KIET Group</li>
+        <li><span>🗄️</span> PostgreSQL · SQL Server · MongoDB</li>
+        <li><span>☁️</span> AWS · Docker · GeoServer</li>
+      </ul>
+    </article>
+    <article class="card tilt now reveal">
+      <h3>Right now</h3>
+      <p>Modernising GIS platforms and building enterprise web apps at <b>Triton Software</b>. Open to a few freelance projects.</p>
+      <div class="now-clock"><span id="clock">--:--</span><small>India local time (IST)</small></div>
+    </article>
+    <article class="card interests reveal">
+      <h3>Core expertise</h3>
+      <div class="chips">
+        <span>Enterprise software</span><span>Admin platforms</span><span>ArcGIS online &amp; offline</span><span>Marine chart engines</span><span>Full-stack development</span><span>Architecture &amp; system design</span><span>ASP.NET Core &amp; C#</span><span>React &amp; JavaScript</span><span>Python</span><span>PostgreSQL &amp; SQL Server</span><span>AWS cloud</span><span>GIS &amp; GeoServer</span><span>REST APIs</span><span>AI integration</span>
       </div>
+    </article>
+  </div>
+</section>
 
-      <div class="row">
-        <div class="col-lg-4" data-aos="fade-right">
-          <img src="assets/img/profile.jpg" class="img-fluid" alt="">
-        </div>
-        <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-          <p>
-            <!-- Focused and enthusiastic developer with a keen interest in software Engineering,MERN stack development and full stack development.
-             By comprehensive exposure to the underlying concepts and applying them vividly to various projects, my love for these domains came into being.
-            I am a passionate individual who thrives to build and apply algorithms to solve real-world industry problems. -->
-            I'm Yash Jain, a professional Full Stack Developer specializing in MERN, Django, C#, ASP.NET, and Python
-            (Tornado).
-            I help startups and businesses build custom web applications, AI-powered tools, and automated systems.
-            From responsive frontends to robust backend APIs, I deliver fast, scalable, and secure solutions.
-            Skilled in MySQL, MongoDB, REST APIs, and real-time app development.
-            I focus on solving client problems with clean code, smart architecture, and reliable performance.
-            Let's turn your vision into a powerful, production-ready product — on time and on budget.
+<!-- WORK -->
+<section class="work section" id="work">
+  <div class="section-head reveal">
+    <span class="chip">Work · Gallery</span>
+    <h2>Work I'm <em>proud of</em></h2>
+    <p class="lead">Real products for real businesses: enterprise platforms, SaaS and AI.</p>
+  </div>
+  <div class="filters reveal" id="filters">
+    <button class="on" data-f="all">All</button>
+    <button data-f="enterprise">Enterprise</button>
+    <button data-f="gis">GIS</button>
+    <button data-f="ai">AI &amp; ML</button>
+  </div>
+  <div class="projects" id="projects"></div>
+</section>
 
+<!-- SERVICES -->
+<section class="services section" id="services">
+  <div class="section-head reveal">
+    <span class="chip">Services</span>
+    <h2>How I can <em>help you</em></h2>
+  </div>
+  <div class="svc-grid">
+    <article class="svc reveal"><i>01</i><h3>Enterprise Web &amp; Admin Platforms</h3><p>Secure business applications and complete admin systems built from scratch with ASP.NET Core, C# and React: roles, dashboards, reporting and integrations.</p></article>
+    <article class="svc reveal"><i>02</i><h3>GIS, Marine &amp; Offline Mapping</h3><p>ArcGIS-based products that work online and offline, chart-data engines, GeoServer and QGIS tooling for aviation, maritime and location-heavy products.</p></article>
+    <article class="svc reveal"><i>03</i><h3>Product Builds: Design to Launch</h3><p>From first design and a working demo to the first production release, in React, with one engineer owning the whole path.</p></article>
+    <article class="svc reveal"><i>04</i><h3>Technical Leadership &amp; Architecture</h3><p>Research, architecture decisions and final delivery for complex products, with clean design that scales without rewrites.</p></article>
+    <article class="svc reveal"><i>05</i><h3>APIs, Databases &amp; Cloud</h3><p>Documented REST APIs, well-modelled PostgreSQL, SQL Server or MongoDB schemas, and AWS deployment with CI/CD and ongoing support.</p></article>
+    <article class="svc reveal"><i>06</i><h3>AI-Powered Products</h3><p>AI integrations and workflow automation wired into your product, from prototype to production.</p></article>
+  </div>
+</section>
 
-          </p>
-          <div class="row">
-            <div class="col-lg-6">
-              <ul>
-                <li><i class="icofont-rounded-right"></i> <strong>Birthday:</strong> 20 May 2002</li>
-                <li><i class="icofont-rounded-right"></i> <strong>Phone:</strong> +91 8979841232</li>
-              </ul>
-            </div>
-            <div class="col-lg-6">
-              <ul>
-                <li><i class="icofont-rounded-right"></i> <strong>City:</strong> Noida,INDIA</li>
-                <li><i class="icofont-rounded-right"></i> <strong>Email:</strong> yjain2529@gmail.com</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
+<!-- PROCESS -->
+<section class="process section" id="process">
+  <div class="section-head reveal">
+    <span class="chip">The Process</span>
+    <h2>Behind <em>the scenes</em></h2>
+  </div>
+  <div class="steps">
+    <div class="step reveal"><b>Understand</b><p>Dig into goals, users and constraints before writing a line.</p><span>🔍</span></div>
+    <div class="step reveal"><b>Architect</b><p>Plan data models, APIs and the simplest thing that scales.</p><span>🧭</span></div>
+    <div class="step reveal"><b>Build</b><p>Clean, tested code in small shippable slices.</p><span>🛠️</span></div>
+    <div class="step reveal"><b>Ship &amp; Iterate</b><p>Deploy, monitor, measure, and keep improving.</p><span>🚀</span></div>
+  </div>
+</section>
 
-    </div><!-- End About Me -->
+<!-- EXPERIENCE -->
+<section class="exp section" id="experience">
+  <div class="section-head reveal">
+    <span class="chip">Journey</span>
+    <h2>Where I've <em>worked</em></h2>
+    <p class="lead">Click a role to open the details.</p>
+  </div>
+  <div class="timeline" id="timeline"></div>
+</section>
 
-    <!-- ======= Interests ======= -->
-    <div class="interests container">
+<!-- SKILLS -->
+<section class="skills section" id="skills">
+  <div class="section-head reveal">
+    <span class="chip">Stack</span>
+    <h2>My <em>toolbox</em></h2>
+    <p class="lead">Tip: drag the chips around — they're not glued down. 🧲</p>
+  </div>
+  <div class="playground reveal" id="playground"></div>
+  <div class="skill-groups" id="skillGroups"></div>
+</section>
 
-      <div class="section-title">
-        <h2>Interests</h2>
-      </div>
+<!-- EDUCATION -->
+<section class="edu section" id="education">
+  <div class="section-head reveal">
+    <span class="chip">Education</span>
+    <h2>Learning <em>never stops</em></h2>
+  </div>
+  <div class="edu-grid">
+    <article class="card reveal">
+      <h3>B.Tech in Computer Science &amp; Engineering</h3>
+      <p class="muted">KIET Group of Institutions, Ghaziabad, UP<br>October 2021 – July 2025</p>
+      <div class="chips"><span>Database Management Systems</span><span>Operating Systems</span><span>Algorithms &amp; Optimization for Big Data</span></div>
+    </article>
+  </div>
+</section>
 
-      <div class="row">
-        <div class="col-lg-3 col-md-4">
-          <div class="icon-box">
-            <i class="ri-global-line" style="color: #ffbb2c;"></i>
-            <h3>Software Development</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-          <div class="icon-box">
-            <i class="ri-database-2-line" style="color: #5578ff;"></i>
-            <h3>Full Stack Web Development </h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-          <div class="icon-box">
-            <i class="ri-camera-3-line" style="color: #e80368;"></i>
-            <h3>AI-Powered Applications & Automation Tools
+<!-- BEYOND CODE (hidden until script.js BEYOND data is filled in) -->
+<section class="beyond section" id="beyond" hidden>
+  <div class="section-head reveal">
+    <span class="chip">Still here?</span>
+    <h2>Beyond <em>the code</em></h2>
+    <p class="lead">Might as well browse some bonus content.</p>
+  </div>
+  <div class="beyond-grid">
+    <article class="card b-books reveal" data-block="books"><h3>📚 On my reading list</h3><div class="shelf" id="shelf"></div></article>
+    <article class="card b-places reveal" data-block="places"><h3>🗺️ Travel wishlist <small class="muted">· hover a place</small></h3><div class="places" id="places"></div></article>
+    <article class="card b-bucket reveal" data-block="bucket"><h3>🪣 Bucket list <small class="muted">· drag &amp; play</small></h3><div class="bucket" id="bucket"></div></article>
+    <article class="card b-people reveal" data-block="people"><h3>🤝 People I'd love to meet</h3><div class="chips" id="people"></div></article>
+  </div>
+</section>
 
-            </h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-          <div class="icon-box">
-            <i class="ri-code-s-slash-fill" style="color: #28a745;"></i>
-            <h3>RESTful API Design & Microservices Architecture</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-bar-chart-box-line" style="color: #f1081f;"></i>
-            <h3>Database Design & Optimization</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-file-list-3-line" style="color: #47aeff;"></i>
-            <h3>Algorithms</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-file-list-3-line" style="color: #47aeff;"></i>
-            <h3>Real-time Application Development (Sockets, Live Dashboards)</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-file-list-3-line" style="color: #47aeff;"></i>
-            <h3>Admin Panels & Custom CRM Solutions</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-file-list-3-line" style="color: #47aeff;"></i>
-            <h3>Authentication, Authorization & Security Implementations</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-file-list-3-line" style="color: #47aeff;"></i>
-            <h3>Cloud Deployment & DevOps (Docker, AWS, IIS Hosting)</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-file-list-3-line" style="color: #47aeff;"></i>
-            <h3>Business Automation & Workflow Optimization</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="ri-file-list-3-line" style="color: #47aeff;"></i>
-            <h3>Clean UI/UX Design with React & Tailwind CSS</h3>
-          </div>
-        </div>
-      </div>
-
-    </div><!-- End Interests -->
-  </section><!-- End About Section -->
-
-
-
-  <!-- ======= Education Section ======= -->
-  <section id="education" class="services">
-    <div class="container">
-      <div class="section-title">
-        <h2>Education</h2>
-      </div>
-      <div class="row">
-        <div class="col-lg-12" data-aos="fade-up" style="display: inline-block;">
-
-
-          <div class="col-md-4 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100"
-            style="padding: 0px 0px 5px; display: inline-block;">
-            <img src="assets/img/education/kiet.jpg" class="img-fluid" alt="KIET Group of Institutions Logo">
-
-            <p style="text-align:left; color:#fff; padding: 5px 10px;">
-              <strong>B.Tech in Computer Science and Engineering</strong><br>
-              <em>KIET Group of Institutions, Ghaziabad, UP</em>
-            </p>
-
-            <h5 style="text-align:left; padding: 0px 10px;">October 2021 – July 2025</h5>
-
-            <h6 style="text-align:left; color:#fff; padding: 0px 10px;">Relevant Coursework</h6>
-            <ul style="text-align:left; color:#fff;">
-              <li>Database Management Systems</li>
-              <li>Operating Systems</li>
-              <li>Algorithms & Optimization for Big Data</li>
-            </ul>
-          </div>
-
-        </div>
-      </div>
+<!-- RESUME -->
+<section class="resume section reveal">
+  <div class="resume-card">
+    <div>
+      <h2>Prefer a <em>PDF?</em></h2>
+      <p>Grab my resume for the full details of my experience and skills.</p>
     </div>
+    <div class="btns">
+      <a class="btn-dark" href="https://drive.google.com/file/d/1MMk3Ei6qt7EmBiUpncXh0aM6TpvdTfMq/view?usp=sharing" target="_blank" rel="noopener">Resume ↗</a>
+    </div>
+  </div>
+</section>
 
-
-    <div class="portfolio">
-      <div class="container">
-        <div class="section-title">
-          <h2>📜 Online Certifications</h2>
-        </div>
-
-        <div class="row portfolio-container">
-
-          <!-- Programming Pathshala Certificate -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/certification/programmingpatshala.png" class="img-fluid"
-                alt="Programming Pathshala DSA and Web Development Certificate">
-              <div class="portfolio-info">
-                <h4>Problem Solving & Web Development</h4>
-                <p>Programming Pathshala</p>
-                <div class="portfolio-links">
-                  <a href="https://certificates.programmingpathshala.com/docs/d037e1cde8c8a4f3aae926256330e452226b3c3e8bd8addb92f934df030aec4e"
-                    target="_blank" title="View Certificate">
-                    <i class="bx bx-link"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- React Certificate -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/certification/react.png" class="img-fluid"
-                alt="ReactJS Frontend Development Certificate">
-              <div class="portfolio-info">
-                <h4>ReactJS – Complete Guide for Frontend Development</h4>
-                <p>Udemy</p>
-                <div class="portfolio-links">
-                  <a href="https://www.udemy.com/certificate/UC-36b15772-4ab9-400d-ba55-155a7aff327f/" target="_blank"
-                    title="View Certificate">
-                    <i class="bx bx-link"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- ExpressJS Certificate -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/certification/express.png" class="img-fluid"
-                alt="ExpressJS Backend Framework Certificate">
-              <div class="portfolio-info">
-                <h4>Master Express Framework</h4>
-                <p>Udemy</p>
-                <div class="portfolio-links">
-                  <a href="https://www.udemy.com/certificate/UC-3e70aa17-d675-4d18-8db3-8a21e3ac3a74/" target="_blank"
-                    title="View Certificate">
-                    <i class="bx bx-link"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- SQL Certificate -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/certification/sql.png" class="img-fluid" alt="SQL Crash Course Certificate">
-              <div class="portfolio-info">
-                <h4>SQL Crash Course</h4>
-                <p>Udemy</p>
-                <div class="portfolio-links">
-                  <a href="https://www.udemy.com/certificate/UC-27789c0f-d4ee-47a1-bd8c-08b53ad03d3a/" target="_blank"
-                    title="View Certificate">
-                    <i class="bx bx-link"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- AWS Certificate -->
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/certification/aws.png" class="img-fluid"
-                alt="AWS Academy Cloud Foundations Certificate">
-              <div class="portfolio-info">
-                <h4>AWS Academy Graduate</h4>
-                <p>AWS Academy Cloud Foundations</p>
-                <div class="portfolio-links">
-                  <a href="https://drive.google.com/file/d/1ur9iZizP3iMFyk2ejzmjnWc_KFUqoyAT/view?usp=sharing"
-                    target="_blank" title="View Certificate">
-                    <i class="bx bx-link"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div> <!-- End Row -->
-      </div> <!-- End Container -->
-    </div> <!-- End Portfolio -->
-
-
-  </section>
-  <!-- End Education Section -->
-
-
-
-  <!-- Start Experience Section -->
-
-  <section id="experience" class="services">
-    <div class="container">
-      <div class="section-title">
-        <h2>Experience</h2>
-      </div>
-      <div class="row">
-        <div class="col-lg-12" data-aos="fade-up">
-
-          <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
-            <h4 style="text-align:left;"><a href="https://www.triton.com/" style="color:#12d640">Triton Software Ltd</a>
-            </h4>
-            <h5 style="text-align:left;">January 2025 - Present</h5>
-            <p style="text-align:left;color:#fff"><em>Software Engineer</em></p>
-            <ul style="text-align:left;">
-              <li>Developing scalable full-stack applications using MERN, C#, and ASP.NET.</li>
-              <li>Creating secure APIs and enterprise-grade admin dashboards.</li>
-              <li>Enhancing automation with AI tools to improve user experience.</li>
-              <li>Optimizing backend performance with MySQL and microservices.</li>
-              <li>Delivering tailored business solutions under tight deadlines.</li>
-            </ul>
-          </div>
-
-          <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
-            <h4 style="text-align:left;"><a href="https://www.univocfoundation.org/" style="color:#12d640">Univoc
-                Foundation</a></h4>
-            <h5 style="text-align:left;">October 2024 - November 2024</h5>
-            <p style="text-align:left;color:#fff"><em>Web Developer</em></p>
-            <ul style="text-align:left;">
-              <li>Created responsive websites using HTML, CSS, JavaScript, and Bootstrap.</li>
-              <li>Built scalable backend logic with Django and Node.js.</li>
-              <li>Engineered user-friendly interfaces for NGO campaigns and events.</li>
-              <li>Implemented secure logins and user role management systems.</li>
-              <li>Improved site performance and SEO to increase web traffic.</li>
-            </ul>
-          </div>
-
-          <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
-            <h4 style="text-align:left;"><a href="https://www.myraa.tech/" style="color:#12d640">Myraa Technologies</a>
-            </h4>
-            <h5 style="text-align:left;">July 2024 - October 2024</h5>
-            <p style="text-align:left;color:#fff"><em>Full Stack Developer Intern</em></p>
-            <ul style="text-align:left;">
-              <li>Designed 100+ modern UIs using Bootstrap and React.</li>
-              <li>Created secure APIs with Node.js, Express, and Django.</li>
-              <li>Used AWS for deployment, reducing bugs by 30% via CI/CD pipelines.</li>
-              <li>Designed robust SQL and MongoDB schemas for speed optimization.</li>
-              <li>Integrated Writesonic APIs to cut reporting time by 30%.</li>
-            </ul>
-          </div>
-
-          <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
-            <h4 style="text-align:left;"><a href="https://www.codeclause.com/" style="color:#12d640">CodeClause PVT
-                LTD</a></h4>
-            <h5 style="text-align:left;">May 2024 - June 2024</h5>
-            <p style="text-align:left;color:#fff"><em>Web Developer Intern</em></p>
-            <ul style="text-align:left;">
-              <li>Created a pet marketplace for secure browsing and purchasing.</li>
-              <li>Built login, product listing, and purchase forms with user-friendly UI.</li>
-            </ul>
-          </div>
-
-          <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
-            <h4 style="text-align:left;"><a href="https://www.mohua.gov.in/" style="color:#12d640">Ministry Of Housing
-                and Urban Affairs</a></h4>
-            <p style="text-align:left;color:#fff"><em>Frontend Developer</em></p>
-            <ul style="text-align:left;">
-              <li>Built frontend for parking system using HTML, CSS, JavaScript.</li>
-              <li>Integrated PlotJS for interactive traffic visualization.</li>
-              <li>Automated server tasks and managed Linux environment with shell scripting.</li>
-            </ul>
-          </div>
-
-          <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
-            <h4 style="text-align:left;"><a href="https://www.oasisinfobyte.com/" style="color:#12d640">Oasis
-                Infobyte</a></h4>
-            <h5 style="text-align:left;">June 2023 - July 2023</h5>
-            <p style="text-align:left;color:#fff"><em>Full Stack Developer</em></p>
-            <ul style="text-align:left;">
-              <li>Created responsive components with React, HTML, and CSS.</li>
-              <li>Assisted in Node.js API development and database management.</li>
-            </ul>
-          </div>
-
-          <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
-            <h4 style="text-align:left;"><a href="#" style="color:#12d640">Mycin Community</a></h4>
-            <h5 style="text-align:left;">April 2022 - Present</h5>
-            <p style="text-align:left;color:#fff"><em>Technical Member</em></p>
-            <ul style="text-align:left;">
-              <li>Led technical workshops for beginner and intermediate developers.</li>
-              <li>Built training modules to improve member engagement and skill growth.</li>
-              <li>Mentored new developers through one-on-one coaching sessions.</li>
-            </ul>
-          </div>
-
-        </div>
+<!-- CONTACT -->
+<section class="contact section" id="contact">
+  <div class="section-head reveal">
+    <span class="chip">Get in touch</span>
+    <h2>Have a project in mind?<br>Let's <em>build it.</em></h2>
+    <p class="lead">Tell me what you're building. I'll reply with next steps, a rough timeline and how I'd approach it.</p>
+  </div>
+  <div class="contact-grid">
+    <form class="card form reveal" id="form">
+      <label>Your name<input name="name" required placeholder="Ada Lovelace"></label>
+      <label>Your email<input type="email" name="email" required placeholder="ada@company.com"></label>
+      <label>Project type<select name="type"><option>Enterprise web app</option><option>GIS / mapping solution</option><option>AI-powered product</option><option>API / backend / database</option><option>Architecture consulting</option><option>Something else</option></select></label>
+      <label>What are we building?<textarea name="msg" rows="4" required placeholder="A quick brief…"></textarea></label>
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
+      <button class="btn-dark" type="submit">Send enquiry ↗</button>
+      <small class="muted">Your details are only used to reply to your enquiry.</small>
+    </form>
+    <div class="side reveal">
+      <a class="big-mail" href="mailto:yjain2529@gmail.com">yjain2529@gmail.com</a>
+      <p class="muted">Noida, Uttar Pradesh, India</p>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/yashjainwebdevloper/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/yashjain-codes" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+</main>
 
-
-  <!-- End Experience Section -->
-
-
-
-  <!-- Start Project Section -->
-  <section id="portfolio" class="portfolio">
-    <div class="container">
-
-      <div class="section-title">
-        <h2>Projects</h2>
-      </div>
-
-      <div class="row">
-        <div class="col-lg-12 d-flex justify-content-center">
-          <ul id="portfolio-flters">
-            <li data-filter="*" class="filter-active">All</li>
-            <li data-filter=".filter-enterprise">Enterprise</li>
-            <li data-filter=".filter-ecommerce">E-commerce</li>
-            <li data-filter=".filter-webapp">Web Applications</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="row portfolio-container">
-
-
-        <!-- New Projects Start -->
-        <!-- Floccare.ai (Enterprise) -->
-        <div class="col-lg-4 col-md-6 portfolio-item filter-enterprise">
-          <center>
-            <h4>Floccare.ai</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/floccare.png" class="img-fluid" alt="Floccare.ai">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/floccareai.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe"
-                  class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- Univoc Foundation Edtech Platform (Enterprise) -->
-        <div class="col-lg-4 col-md-6 portfolio-item filter-enterprise">
-          <center>
-            <h4>Univoc Foundation Edtech Platform</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/Univoc.png" class="img-fluid" alt="Univoc Foundation Edtech Platform">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/univocfoundation.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe"
-                  class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- Warehouse Management System (Enterprise) -->
-        <div class="col-lg-4 col-md-6 portfolio-item filter-enterprise">
-          <center>
-            <h4>Warehouse Management System</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/warehouse.png" class="img-fluid" alt="Warehouse Management System">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/warehouse.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe"
-                  class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- Smart Invoice Generator (Web Applications) -->
-        <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
-          <center>
-            <h4>Smart Invoice Generator</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/smart invoice generator.webp" class="img-fluid" alt="Smart Invoice Generator">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/smartinvoice.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe"
-                  class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- Bufzy - Shopify Custom Store (E-commerce) -->
-        <div class="col-lg-4 col-md-6 portfolio-item filter-ecommerce">
-          <center>
-            <h4>Bufzy - Shopify Custom Store</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/bufzy.png" class="img-fluid" alt="Bufzy - Shopify Custom Store">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/bufzy.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox"
-                  title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-          <center>
-            <h4>Netflix-clone</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/netfliximagenew.png" class="img-fluid" alt="">
-            <div class="portfolio-info">
-
-              <div class="portfolio-links">
-                <a href="projects/netflixclone.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe"
-                  class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-          <center>
-            <h4>chat-app</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/chatappimage.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-
-              <div class="portfolio-links">
-                <a href="projects/chatapp.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox"
-                  title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-          <center>
-            <h4>Ecommerce-app</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/Ecommerceappimage.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-
-              <div class="portfolio-links">
-                <a href="projects/Ecommerce.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe"
-                  class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-          <center>
-            <h4>news-article-app</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/newsappimage.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-
-              <div class="portfolio-links">
-                <a href="projects/news.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox"
-                  title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- Airline Rating System (Web Applications) -->
-        <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
-          <center>
-            <h4>Airline Rating System</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/airlinerating.webp" class="img-fluid" alt="Airline Rating System">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/airlinerating.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe"
-                  class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- Recommendation System for Airlines (Web Applications) -->
-        <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
-          <center>
-            <h4>Recommendation System for Airlines</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/recommendation.jpg" class="img-fluid" alt="Recommendation System for Airlines">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/airlinerecommendation.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe"
-                  class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- Chatbot (Web Applications) -->
-        <div class="col-lg-4 col-md-6 portfolio-item filter-webapp">
-          <center>
-            <h4>Chatbot</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/chatbot.jpg" class="img-fluid" alt="Chatbot">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/chatbot.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox"
-                  title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-          <center><h4>To-Do App</h4></center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/todo.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/todo.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div> -->
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-project">
-          <!-- <br> -->
-          <center>
-            <h4>Notes app</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/notesimage.png" class="img-fluid" alt="">
-            <div class="portfolio-info">
-              <h4>Resume Section Classifier</h4>
-              <div class="portfolio-links">
-                <a href="projects/notes.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox"
-                  title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-          <br>
-          <center>
-            <h4>calculator</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/calculatorimage.png" class="img-fluid" alt="">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/calculator.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe"
-                  class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-project">
-          <center>
-            <h4>Count-down-counter</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/countdownimage.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/countdown.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe"
-                  class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-          <center>
-            <h4>weather-app</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/wheatherimage.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/weather.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox"
-                  title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-
-
-        <div class="col-lg-4 col-md-6 portfolio-item filter-project">
-          <!-- <br> -->
-          <center>
-            <h4>Todo-app</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/Todoimage.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/todo.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe" class="venobox"
-                  title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6 portfolio-item filter-project">
-          <!-- <br> -->
-          <center>
-            <h4>Image Gallery</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/imagesgallery.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/Imagegallery.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe"
-                  class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-6 portfolio-item filter-project">
-          <!-- <br> -->
-          <center>
-            <h4>Music player</h4>
-          </center>
-          <div class="portfolio-wrap">
-            <img src="assets/img/project/musicplayerimage.jpg" class="img-fluid" alt="">
-            <div class="portfolio-info">
-              <div class="portfolio-links">
-                <a href="projects/musicplayer.html" data-gall="portfolioDetailsGallery" data-vbtype="iframe"
-                  class="venobox" title="Project Details"><i class="bx bx-info-circle"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-
-        <!-- New Projects End -->
-
-      </div>
-    </div>
-  </section>
-
-  <!-- End Project Section -->
-
-
-
-  <!-- Start Skills Section -->
-
-  <section id="skills" class="services">
-    <div class="container">
-      <div class="section-title">
-        <h2>Skills</h2>
-      </div>
-      <div class="row">
-        <div class="col-lg-12" data-aos="fade-up">
-          <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100" style="background:#fff">
-            <h4 style="text-align:left;color:#09203a">Languages and Databases</h4>
-            <p style="text-align:left;">
-              <img src="https://www.vectorlogo.zone/logos/python/python-horizontal.svg"
-                alt="Python Programming Language - Full Stack Developer Skill" height="50" width="150">
-              <img src="https://www.vectorlogo.zone/logos/java/java-horizontal.svg"
-                alt="Java Programming Language - Object Oriented Development" height="50" width="120">
-              <img src="https://www.vectorlogo.zone/logos/w3_html5/w3_html5-ar21.svg"
-                alt="HTML5 Web Development - Frontend Markup Language">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg"
-                alt="CSS3 Styling - Responsive Web Design" height="60" width="90">
-              <img src="https://www.vectorlogo.zone/logos/mysql/mysql-horizontal.svg"
-                alt="MySQL Database Management - Relational Database" height="70" width="130">
-              <img src="https://logos-world.net/wp-content/uploads/2023/02/JavaScript-Logo.png"
-                alt="JavaScript ES6+ - Dynamic Web Programming" height="50" width="190">
-              <br />
-              <br />
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/C_Programming_Language.svg/1853px-C_Programming_Language.svg.png"
-                alt="C Programming Language - System Level Programming" height="50" width="90">
-              <img
-                src="https://w7.pngwing.com/pngs/956/695/png-transparent-mongodb-original-wordmark-logo-icon-thumbnail.png"
-                alt="MongoDB NoSQL Database - Document Database Management" height="50" width="90">
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Firebase_Logo.svg/1280px-Firebase_Logo.svg.png"
-                alt="Firebase Backend as a Service - Real-time Database" height="50" width="90">
-              <img src="https://www.vectorlogo.zone/logos/typescriptlang/typescriptlang-ar21.svg"
-                alt="TypeScript - Strongly Typed JavaScript Development" height="50" width="120">
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Go_Logo_Blue.svg/1280px-Go_Logo_Blue.svg.png"
-                alt="Go Programming Language - Backend Development" height="50" width="90">
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Logo_C_sharp.svg/1200px-Logo_C_sharp.svg.png"
-                alt="C# Programming - .NET Development" height="50" width="90">
-              <br />
-              <br />
-              <img src="https://www.vectorlogo.zone/logos/postgresql/postgresql-horizontal.svg"
-                alt="PostgreSQL Database - Advanced SQL Database Management" height="50" width="150">
-              <img src="https://www.vectorlogo.zone/logos/redis/redis-ar21.svg"
-                alt="Redis In-Memory Database - Caching and Session Management" height="50" width="120">
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/SQLite370.svg/2560px-SQLite370.svg.png"
-                alt="SQLite Lightweight Database - Embedded Database Solutions" height="50" width="90">
-            </p>
-          </div>
-
-          <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="lefade-up" data-aos-delay="100"
-            style="background:#fff">
-            <h4 style="text-align:left;color:#09203a">Frontend Frameworks & Libraries</h4>
-            <p style="text-align:left;">
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/2300px-React-icon.svg.png"
-                alt="React.js Frontend Framework - Component Based UI Development" width="90" height="70">
-              <img src="https://miro.medium.com/v2/resize:fit:1400/1*i2fRBk3GsYLeUk_Rh7AzHw.png"
-                alt="Angular Frontend Framework - Single Page Applications" width="90" height="70">
-              <img src="https://www.vectorlogo.zone/logos/getbootstrap/getbootstrap-ar21.svg"
-                alt="Bootstrap CSS Framework - Responsive Web Design">
-              <img src="https://miro.medium.com/v2/resize:fit:1200/1*fEyeESs-HxVR7Zlr-fdlvw.png"
-                alt="Vue.js Progressive Framework - Frontend Development" width="90" height="70">
-              <img src="https://www.vectorlogo.zone/logos/nextjs/nextjs-ar21.svg"
-                alt="Next.js React Framework - Server Side Rendering SSR" height="50" width="120">
-              <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-ar21.svg"
-                alt="Tailwind CSS Utility Framework - Modern CSS Development" height="50" width="150">
-              <br />
-              <br />
-              <img src="https://www.vectorlogo.zone/logos/jquery/jquery-horizontal.svg"
-                alt="jQuery JavaScript Library - DOM Manipulation and AJAX" height="50" width="120">
-              <img src="https://www.chartjs.org/img/chartjs-logo.svg"
-                alt="Chart.js Data Visualization - Interactive Charts and Graphs" height="50" width="90">
-              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDuKhlhmRkdMfJua8yD8aH8ALS457fvo-t5A&s"
-                alt="Recharts React Charts Library - Dashboard Development" height="50" width="90">
-              <img src="https://redux.js.org/img/redux-logo-landscape.png"
-                alt="Redux State Management - React Application State" height="50" width="120">
-            </p>
-          </div>
-
-          <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="lefade-up" data-aos-delay="100"
-            style="background:#fff">
-            <h4 style="text-align:left;color:#09203a">Backend Frameworks</h4>
-            <p style="text-align:left;">
-              <img src="https://www.vectorlogo.zone/logos/nodejs/nodejs-horizontal.svg" alt="vectorlogo.zone">
-              <img src="https://www.vectorlogo.zone/logos/expressjs/expressjs-ar21.svg" alt="vectorlogo.zone"
-                height="50" width="120">
-              <img src="https://www.vectorlogo.zone/logos/djangoproject/djangoproject-ar21.svg" alt="vectorlogo.zone"
-                height="50" width="150">
-              <img src="https://fastapi.tiangolo.com/img/logo-margin/logo-teal.png" alt="vectorlogo.zone" height="50"
-                width="120">
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/.NET_Core_Logo.svg/2048px-.NET_Core_Logo.svg.png"
-                alt="vectorlogo.zone" height="50" width="90">
-              <br />
-              <br />
-              <img src="https://nordicapis.com/wp-content/uploads/How-to-Create-an-API-Using-The-Flask-Framework.png"
-                alt="vectorlogo.zone" height="50" width="120">
-              <img src="https://www.tornadoweb.org/en/stable/_images/tornado.png" alt="vectorlogo.zone" height="50"
-                width="90">
-            </p>
-          </div>
-
-          <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="lefade-up" data-aos-delay="100"
-            style="background:#fff">
-            <h4 style="text-align:left;color:#09203a">AI, ML & Automation</h4>
-            <p style="text-align:left;">
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/ChatGPT_logo.svg/1024px-ChatGPT_logo.svg.png"
-                alt="vectorlogo.zone" height="50" width="90">
-              <img
-                src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAeUAAABoCAMAAAD4txjiAAAAvVBMVEX///8PDw3Zd1cAAADb29v6+vmjo6Pw8PDXbkrYdFPXcE0LCwnZdVTU1NNlZWXXb0zi4uLBwcFcXFsFBQDz8/PWa0Xn5+f24dvtw7dOTk3mqZf78u/y1Mu4uLg1NTRqammSkpE9PTzgknrcgmWBgYD13tfkoY2rq6v89PIhIR8nJybwzcPMzMveinCysrJGRkUXFxWcnJzquKmGhoXimoR2dnXuxbk4ODfbfmDlp5QuLixnZ2dSUlHinYnVZDtS7SOCAAAXeklEQVR4nO1daVviTLMWmkASguybiLIpyA6Kowxz/v/PerN0kqresgAzj+eiPinZOn137dWVuzs5LUZfo4dOW3HGjX48LZpW1jJM/VN6Rvu2An469cysR81HyRl7Xf/T+6tjutGlaWxQlI2V8Hjvy14GZvYvj+pGF6UHn5VtZhYK5j/uCebD3x7YjS5HWtYKUDa+BSf4Al0qz2/0A2gVopw1Z/zxPUVZv6H8g+nbACjv+eNflkqc3+hn0KIcomzxNtbMXwSWgM9v9FOo1wxRzpYX7OE2XQTW+F8MLj41CoVC418P4hzS7BcoXO/2X0Ax81i+6NQy+7jeCM6mwvq+SAgZ/OtxpCatenizX6B7vSc86oCZ9RfmqC/QBZ5U+9Em7cKj0WxKdkVuN7QnqJjJkOmFx/KXqDKt0Rc4XPEpH8D+MkbMwQ41sU1Olnd0m5oi5ysFaZX+7nB6mr9tM5nt2/xpc/8+rbYi8W5UJw4PZFwi1cuM5W+SVho8hS/wfsUn9cqQmRlTOnCkWCZ/1cW/p6Dl4FQnDtXrRZfq3r+k3p1U5bqqML33eIASWZ4/lL9Knpyuhy8wuObTPgHMxis+5ofGmoyJTUG2zfLzZHaj6kAFsILkKFsyH5QE1+VcHkCXEdF5/1lqTU/cC+yu+sQxjIzgvMQfKs5NfMVDsDDMc2R2ZZLxxZWUbL4+DlrslUfAA/4k5c4YyV+n3/yLX9mweAEGGBMZGRkifb0HF6QPl5RqMibmgf7NMOovfnGQStqB/At6FrxA/7qPfIUBMCSCKZtjE3sPfWwjZbikcmJXs6OQ645uFgBtuxkI5wO/QMgV3c3L007wAlc2H6EBZnbgEQo/CpcsoO/FWeXxSJtgjF1razs/Ph3n27pQUxPyDGHMPTPnFMmlvbrrUmvCvuRFDYt2Z/HYZmZkH+YfsT1FubYMxPIL5GRmUcSl5Rt4Q8fIOg2qOR/ERmW5uxcATbBMZqbpp6Fsv+eOIOvikoZFzyqXdd1gUkwgAgY1cxD/DGewbUKQs800VSTv4O1sjO9FoqrKMivvKzUGb3Ct/DSUbZo+AZgviPLsyxXClo6tLBgBA5q57f1srcD1FgTZSBHfbpyAsCZkwhnQlAoHRnPziisfnvAjUb4rwam4HMpBAZA+QrMyCg0wwMwUfCM0vlYGBJl1vOJQ6w1C81uGsUOVDbmhnIZCVjSy0AeCuamwmoCGsc2gvvOhjEBOUVtQAgxKIp2HAZTa/Nk3lMUEotYWspxAAVjoN1GrLIh7fuoI5LKg7CCCcjCkN1cxskd9GMNcs0dvKItpD40n/U94YCYKgFFH2veJ2xjkFF5UBYI8jINLNYSZ5NmDN5TFhJzdrDkO9WonFMYBM3va2je+ZhayvKyvxAGRBtDJ5Fc8WNbBJXyg94aymLQxMp+McqhZQTjb94+82j8/hTHClhebv4pBG4hK3FjVu38Rn7S5oSyhnoGxagZK+DE0wGgOQvvy/vP09zfjKXMp50g6QFDiJwqHfgJ2wh65oSyj3grbyebKl9rASyq7v9FibC+JzFhe5qv0CTKqwldKkDLPUdXMF1PcUJZTp4kjGxaV2sC48oQ0/cFNLrOWV/JwSAPkIepvSTCZeHNBntkDN5QV1BszwpdK7T+AmR2lS4Mi1p0jvC2McvJwCEy2Jcuy0fVB7tkDN5SV9MCIX09qg9yU4ThZXlDErd/8wOsiRThkCV6oPk927cC9ltTY328oq+nRZGxt15aCe+N6fm2fE/HsMOGQFJvjNqlZ2ZYkrmYmJ/b3G8oRNBth4PRXe5a0EGWHmb0Qis23rFIWb4JVEjS9iom0skOuZiYb9ucbypG0LyN2Nr/aKDRSnt09uCeYPSYRlSZHgVmZc4miKOeiPGR/vqEcTb0VYlFL78Bshi3DadD7ccyEQ5J7yuh10lRFOCWbhBMBN5TjUAdrZ/3j7iVgZltk022vJsPJaXas15DATn59dWDT7hyUG4VcdT3NT6frZaUQc0U0WqXpdKqux9IKlX4+v4sRyStUnAHk8+tlsKEgIcqN1rI/dd6glWhTGMPO5uoBwI5KeM9SyncFlEG82FaRuChr1ffTGwE0rw3UsbfCsj+432zdkzk33adcNX84Hb07RlSQFtbPQ/j8+7WLUwKUtephUwxusO0K69Rl1EHa2YLVnJ9fApCzepoaoDwS2BcrSY2Hcr/G1gsW3QpCYZVKpbQeHH7RuSyKrQhbKuwmpy3dAeKdpOJlbd1lRuA8/7mUAOUlszvBwXuej6+keoyxDWAW/ijLKWuqDNUQoXwxBRQH5fxWUtlfZMpCHdpB5PzhDriXIeyyyRC5CG0MisIREFKr5OKhvD6KStftpcLlYuX0iY1tJVlfghto7cXDaKyPpKGSAnzLIok/tAiKRrk0V1T2F7lilYHgbC7hOecxK8pRztelI7CXWRyUS0N+J4n/2GH8vQZydublNUZy1l7sR1ZTN03Dyhr6lyQZuUas/Cv2wKIoEuVBOD+BTsPTNGDOF2DB7mw58nNeLEpQrjyhcmKv1jz4pRhHxE1Uu4yii6oAdYx47AzKQ7T25+s4Wy5DM11mft+jt7ncPt0olCegaKH4PK0uq/1dl6n3H8ALhCiz8zgXoCyJ80wJHKGtSoebzfCNiCW4EOUW2ixU5+rUi0mkNmNsy4iWF/QWDytTd/gXkwxltPovuLcvAuUdAHkSMFvrHRe7V9ENWW4XlI6eXNWNzqk/Ccc3CSGx8Xlfeuae1hIUm0tQzoWjcZ567NY2zAiLiXbRdWJoZ+P1rve4H+l62RQ5WbKtcS3MPQkWXwSpUS7JSsZyULMyRSuNks3tCEJBvUPL2R6PLDQu+OoQ0LrkiCWCNuD4WYTyMhgKIcM8PaEwfcIPT7LBii0vENKXw8LSRSBxpasY5cvt7VOj3A3ZgMlmFSDMvAbJHWNE6nYoBMAlUu5gaUxRUDRRYfdtClDOBc8gvxCUebgQiyS6FhbQvhnJzkIWdg8Y5aYlMbJ3GOXL7fpSolwBnMSu9gpyPTlftwBdKZlVBN+KT4qCejX7CaKFrXUxzPxzGj6/s0aiI6fg3pug78zLavS9338uXtq93kzmTcdiZyHC+up1IQ2XHIj6bVKTEmVgSfG+G4JowB1+h4clzooGz+EKHO76AGRJnO0YMS+bAGR+leSQKKGV6nvdMAzTNMu2TjWyX+PV6M/3vrN4tEFH0Yy9MBSiAtjUjfGDHGE4WvWspSAlyqFhX6xzVza2oJqfd+3WMVCGr8Wj3AJGgcw8KmH1yqIcrER+u8GdY76Hl9a33m84d2hZlgu6s/2x2Wxa4w8b8kcX8IfYERIH4Ob4u9OOLMt+w2GiRFpESUqUw3hbUVCagriVG1E1Dso1FcrhEpDHwbGQY1EOtIqkEhIKfGpdPih51HIgdyxnzjeSXWDq5dVr5yVeIJX8E5SPICDCX4oiyJxAPBvlNZDX8uBnToWyf3si9tLQG9SP3m/j+FHMCLJZ2BzvHxMkLf4NyhuVXkaD4hXzuShrmVBeq8IDR/n+5QBEqaMEjXSq+nu67QIZhi2rY7KrkIUdhD/2Lwm3zvwblIE4FD0SLgLOQj4X5V0sVkbBORblKFbGiT7fHZw97l8/Rqvx+Ctrm8Q2lcumS4YRE33LHH98pmgJpDEo/yUbGyAlMnLhIuBiGmeirL0FPKqO5+alKAd+oDyIBFxFXilps16v126/PC4+O/v9/uH79c/HyIb/K2tbY2UF1uPHdP2AWJQv12RPHRVxzC+aoxAYqcDRqh8VKyQNyn31ApM8B6EcDE/uklRgO6UkUYjZbKWAudxsZlcfD/t9h5LnfUfelUFZ5BekIzXKhblTU/H8vl5WBFYi8JiLb6xUPRPlUBsUt0oDVV5F4EuD4lZ8ZW5wxGUJSbp49qLktmWYIVHv+2v18fqgaBZ0tU6EEdmKRknRoRdeu70syi25wmZIinJgfYtuoC2ZDp6EPL0n0IP7uK4UAt7xvk19LFXZGYzy5XrHnlPDCa/NsDHO81AGAYuIJS1FORgdZ/9r/eciyGg5KmmzSxJoWlhKr9qUZKJ8sJuy4s5fOMcjzN+kov8oyiCdHpEvkqIcpLOw8dWadgkDMa0TjEsvK5Xp5VT7PT6MDV2BtC6pCYNluk5dRZJRKekMlFvPV0MZOMtRDoUU5SBcCMKjXsP34Pw6IW+HarK37n00QfsgIa86HSZ6j/txU5p8lHx1iqnAuJzDnBbl5fsTTO9eGGXo4Si9ZTnKYSbER3n5foRcLO0praLZQ5h0NIxXMYhG1ot3aS/7UVaItKRd9pRB+WKuVBqUC/1nttTjwij34cXqwchQDkOfjsQuVNGQ3ZaW+eSs0gEKWR/NOhL17MN851R9dT6yXNxb8qmaHIPyIPEAJZQY5Uq+Kyi6ujDK0EdLiXK4DZgM1rU6VsX1+36K/sGLMdi3rH/iD5ZgFPHm9HbnNdssh0gbku9YNBgj+2IfW0mGsiung/mCpZWXRflwPsowbofl9HayTLMhrL3SQ4bUP2Z3ba+LjNDetizWXeotvp1CP8tZIB8yX4qtirjUp5/io1zo3wOh55ZTgmqRy6J8Oh/lPidvPJdpkC463Pujgw6cxsL+xav6sVYLIcymwMCaPe5tpEfyEPeOQflSlV8xUc7lof/hTte0cD1Panh5lJ0xd6cprVZtDzC2mq9OsJKmKJs9iXaWdICaqdIYJQZleV49GcVBefmeAarY8zALd9f0l1E7ZPULxELZ3VTVTy3/PqFUNrMul9IGInqHNobiLWmZV6wiXC0i3YmgJG2Xz+d3yHuIRLk12GLLZfvse5jXQxkljdN5Uuj5T5MznJL2GFhZVvPBfXvaQMT8uJu5f4xhF1aKuJ58A/P7BUT22s0uoRqqCJS1d4LK3skBWC5/iZfTRUVAq53zAsJ72PXLpEFo+jkaKzvzGgYZH+EmZqM9ora4nrijG+tLpQlyuokekoCXq8g6Pb7jIML1UEY1HOkinGC+REXAcakNW34Fne/9fqrNF9rsy/gOv0Nk7oMGUmbibrqRtceR5L04jpspUZ7Cmp8TJ/SuhzJqoTJQvlR07Ctzxsd10HaZcpBNov1U3b7XrvHl7FYOWmrr7bsO7dVprhIWFFQZlJPviHO9UKZCXoUy6qwtqJW9HsowbB/BidI4NigQiLfjiF8KaOubEVpTtJO9t7HRVchOl/uez/XO3uVHujnS+ErYkmDIwJy0KNvbAs1UdShQbkGQRXUL10MZGiHqsi85yiCtFaubpVYkz/gtP2EIWh8FcPkxLy/A5fK121g5qMR3tjT2vijM2WQws8ycVNt4U8eEzRQoH6I02/VQRmF7tWKWooz2fsTY1HggRYKa8sBPuxnNsMRjRm0rmlgyqJC2KSj8c/7VVh7olpGs0G/DwJzsS2i0/QxTOSFHuRFpAV0P5SVCWVksIkW5hORBJDM7/jXWglkc0AyIhkPoHuSZy9jefuUgsO31m/imhng5UTPOCq4LSpgPpqzJdHKRo4y2wAiF5vVQhqZTxIZEed0XjLNHWjHuVhyslwLj2g1oBvTq/e7vTvWaMja9qQu63Hu9Y/yveSbrucr6zEkMMH82GOElR/kgl+WCa9Uoy/wBaa0IElvK95SjjDfXqOMLuYzjoePl9H+UL5t/oJ3sNzkvU3X76YJuef+EzXY9Eb6gCQ798y4BsQZYgt3q/n5jRvjKUQaeW7F+JsqyyJMUZVw1oTI05SiXsEBQRb+8jzcx/Sttp9fZI5FFjEgTUWH3xW+HfYN8cdBTl/7yQg24RNHOFiuzY6vmYGETeWQDoayh+FNylKFqlRboSVHGMSC+fWhIin5fw7gw07gAa6PtzfGf/QI5vDOqrMOPZrt12WGzmOBrB1Rt+1GVRDAzdnbsb1eEgDARAjnKig1IomtZlFEfLok7kAPBecbGwv1lFM1lp3KUUV8lefeQxr0HcoTL5hIFMfxOgeY1QA9Cme1AZtPeIdqrx/16ko+p71iYY3EziG8wKR65xB5GMWMBfQ+HtZAaSCsK7SfU9IFBmS2BGkjeDLc0ZBbjG25QQ2qCYWg7P90Wo8rdT0mE3Re9uCbo+bP3YQ6k+KdXzVn+w95NQQMW5hgV+GBRs31aY+llYWf9KlFN8J0Gk2jkN399pYt3mNeYyxmEhNzcuMeSnSnWYySf8+FTRsNXBkGkvi7ZggFo4Svl0JgK29z7NGZkts3fX16X9CQpqgkL832UoIELg60lkqOMvkjPrSXtwGz34MQh7lDG2olOsgu9R51pZ5BnEdrwJth6y3A8G6GrMTcpEtLdlehrNpaDDczGREpF/5PK8ONBXhmnCVytsN99+LmwV+c3K1GT3R2e34xwp1pIFaVXgiJEsgg3P4FrrqWXqr96hhW5LY+FlNKAawBEDohVC1O3lRRqPMb2GSrUufZxbvL1abM5Mn3Jot1S//My1hhwg5dvRA7xHsazKX06hfrJWt+zU1wkT1JvsMB0J2RzrZDjsMBjU52HQKk11u42siLuqMoutRZz/Vve3VGnNdzqIvcrGjXIa/U3LG9zzGL2cp/9SqHRKLSqTgNB18XtIpgnjFxbCjt4Om0e6wyrRGdy/c/LwJZsdFNcGQUxg0wzUNe21E5kf9lU2nLr/DgQ+ZTLA9vhjhGduOs21n1MG0VCajunQeOg5s1vnVSeUMusQUUr5KphM+UTI5IJ2Q67Hg95jsuThk6pk+HBfkKANWNo0nsE5N2ju8SLmNTe19VlaGWxgl9ChNuzyVEQyIIRDppUxlzaDgLg3tfiXNL2Sawv75ID2yPWmcPJOhfIXK1Vyj9zLSfZAEWD6T2ElOuaV2pwfm0Ji3DwDwc8veQmuAgr38lR46I8LgXycCJGCKYUn7Q+K9ccAgJLsFZ4IvPIDLQfo8aOL63sM3AWmbezU1L1jQPQncP5r83p1B0et1z/aW8aj+Ey13KDDCsTurAafaiYILKtMJLAPxCa08+qCSbdxp0m6LoKIzDKGzinHgtCZkVGQF7R+Nk/fxjJyX4iijGU/Q8vM2cH8WzAzKlIG4jaehe9zsK21hG2/A7rPUqHU0a4DMjTb58TeM0I5sVdDQJuA5W1DXYRwbOcIlRtK3gAtPQnSoTIpiHmVWzq9VV9k92xxMgH+NUhjG6lNdlsy/NgD3s5xWdoMDUGbF9aBdUd1Q2CAmvRGvHP9E+qSs4JRKImEChA8bdk80tbzGuiRYL8Oc6Wh+N0B8F3arYX+gBNVKGrWCxFkolRKElzFCajW2eeBuY/lu5/vddUdB6IS428sE+/YFLJnKnMY5UufO8wPFAVTbJt0i/DE1ivDnmdFUFTewefrmcqoviYp1K3G2wCVk5inItk7g0CixNXks1rrOs7zcimiXBmuZA8VuaK9ajxZfC1mjQ/meprQzwtJ0IFjGaOnHZcHHpNijKCQSDb2eatG2ij4SglOTExRI0z8h3bwGceH2VquNUGVUH7kuqQu4Vzvi8yDugevyb5kiiaqu3q/Cw5lwi/r8KT6xyZXFiDusaiL5GMLQn+Kak06Pq62KNM0VfPhGwOeeEe3TVREDyx2nVv7dzTncgTI9+qjnqnB7uC3Enl4C5DZ1QeEoDRWsS7Jxk+55dyK7fk9AAJXs8dROicP9N7vJ0mfWVZa/U+A+7izk9tHbcOw9kJZ664s2nZpkgut5uGfUnzTOsLUSM3HdTm28CdLG7nm/v3fLUilUZaQUH41Er+95s7kZmnyZpf+tp04zw3s+EFBh1c9X3oOUnFpwnaUVpyuW9aipSZmu0WPnn3yAzxPexFuLWFQCsGXo3l7v5IRzK3nf8k21MW2eYHV3TrR8OENtbidWw8XBLk4KmtVqvSahUaF/+Un1awbys/rDzoUqFVqXDnaBVRgykpNeyX45Cxf0twC28kkaMVkSA82fN96GuAeaP/CC18JzpFO8Yb/RTy083lNB/7u9EPoaAyN13fzRv9DBrT0NdP/KTxjeLSZ5NPYNzo/x3tdcMsXyzycaP/KL2sOjfT66fR/wD/YLZ1XjEzZQAAAABJRU5ErkJggg=="
-                alt="anthropic-claude" height="50" width="90">
-              <img
-                src="data:image/png;base64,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"
-                alt="langchain" height="50" width="120">
-              <img src="https://www.vectorlogo.zone/logos/opencv/opencv-ar21.svg" alt="vectorlogo.zone" height="50"
-                width="120">
-              <br />
-              <br />
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/NumPy_logo_2020.svg/1280px-NumPy_logo_2020.svg.png"
-                alt="vectorlogo.zone" height="50" width="120">
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/SpaCy_logo.svg/1280px-SpaCy_logo.svg.png"
-                alt="vectorlogo.zone" height="50" width="90">
-              <img src="https://avatars.githubusercontent.com/u/6289056?s=200&v=4" alt="vectorlogo.zone" height="50"
-                width="50">
-
-            </p>
-          </div>
-
-          <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="lefade-up" data-aos-delay="100"
-            style="background:#fff">
-            <h4 style="text-align:left;color:#09203a">DevOps & Tools</h4>
-            <p style="text-align:left;">
-              <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-ar21.svg" alt="vectorlogo.zone">
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Jira_%28Software%29_logo.svg/2560px-Jira_%28Software%29_logo.svg.png"
-                alt="vectorlogo.zone" width="90" height="50">
-              <img src="https://logowik.com/content/uploads/images/301_docker.jpg" alt="vectorlogo.zone" width="90"
-                height="70">
-              <img src="https://1000logos.net/wp-content/uploads/2022/07/Kubernetes-Logo.png" alt="vectorlogo.zone"
-                width="90" height="70">
-              <img src="https://www.vectorlogo.zone/logos/nginx/nginx-ar21.svg" alt="vectorlogo.zone" height="50"
-                width="120">
-              <br />
-              <br />
-              <img
-                src="data:image/png;base64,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"
-                alt="vectorlogo.zone" width="90" height="70">
-              <img
-                src="data:image/jpeg;base64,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"
-                alt="vectorlogo.zone" width="90" height="70">
-              <img
-                src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/visual-studio-code-icon.png"
-                alt="vectorlogo.zone" width="90" height="70">
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/IntelliJ_IDEA_Icon.svg/2048px-IntelliJ_IDEA_Icon.svg.png"
-                alt="vectorlogo.zone" width="90" height="70">
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Eclipse-Luna-Logo.svg/1280px-Eclipse-Luna-Logo.svg.png"
-                alt="vectorlogo.zone" width="90" height="70">
-              <br />
-              <br />
-              <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-ar21.svg" alt="vectorlogo.zone"
-                height="50" width="120">
-              <img src="https://static1.smartbear.co/swagger/media/assets/images/swagger_logo.svg" alt="vectorlogo.zone"
-                height="50" width="120">
-            </p>
-          </div>
-
-          <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="lefade-up" data-aos-delay="100"
-            style="background:#fff">
-            <h4 style="text-align:left;color:#09203a">Cloud Platforms</h4>
-            <p style="text-align:left;">
-              <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-ar21.svg" alt="vectorlogo.zone"
-                height="50" width="150">
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Firebase_Logo.svg/1280px-Firebase_Logo.svg.png"
-                alt="vectorlogo.zone" height="50" width="90">
-              <img src="https://www.vectorlogo.zone/logos/vercel/vercel-ar21.svg" alt="vectorlogo.zone" height="50"
-                width="120">
-              <img src="https://www.vectorlogo.zone/logos/netlify/netlify-ar21.svg" alt="vectorlogo.zone" height="50"
-                width="120">
-              <img src="https://railway.app/brand/logo-dark.png" alt="vectorlogo.zone" height="50" width="120">
-              <br />
-              <br />
-
-              <img src="https://www.vectorlogo.zone/logos/digitalocean/digitalocean-ar21.svg" alt="vectorlogo.zone"
-                height="50" width="150">
-              <!-- <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Microsoft_logo.svg/2048px-Microsoft_logo.svg.png"
-                alt="vectorlogo.zone" height="50" width="120"> -->
-            </p>
-          </div>
-
-          <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="lefade-up" data-aos-delay="100"
-            style="background:#fff">
-            <h4 style="text-align:left;color:#09203a">CMS & UI/UX</h4>
-            <p style="text-align:left;">
-              <img src="https://s.w.org/style/images/about/WordPress-logotype-alternative.png" alt="vectorlogo.zone"
-                width="120" height="50">
-              <img src="https://www.vectorlogo.zone/logos/shopify/shopify-ar21.svg" alt="vectorlogo.zone" height="50"
-                width="120">
-              <!-- <img src="https://cdn.worldvectorlogo.com/logos/figma-5.svg" alt="vectorlogo.zone" width="90" height="70"> -->
-              <img src="https://www.vectorlogo.zone/logos/framer/framer-ar21.svg" alt="vectorlogo.zone" height="50"
-                width="120">
-              <!-- <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Canva_Logo.svg/2560px-Canva_Logo.svg.png"
-                alt="vectorlogo.zone" width="90" height="70"> -->
-              <br />
-              <br />
-              <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/2101px-Adobe_Photoshop_CC_icon.svg.png"
-                alt="vectorlogo.zone" width="70" height="70">
-            </p>
-          </div>
-
-          <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="lefade-up" data-aos-delay="100"
-            style="background:#fff">
-            <h4 style="text-align:left;color:#09203a">Payment & API Integrations</h4>
-            <p style="text-align:left;">
-              <img src="https://www.vectorlogo.zone/logos/stripe/stripe-ar21.svg" alt="vectorlogo.zone" height="50"
-                width="120">
-              <img src="https://razorpay.com/assets/razorpay-logo.svg" alt="vectorlogo.zone" height="50" width="120">
-              <img src="https://www.vectorlogo.zone/logos/paypal/paypal-ar21.svg" alt="vectorlogo.zone" height="50"
-                width="120">
-              <img src="https://www.vectorlogo.zone/logos/whatsapp/whatsapp-ar21.svg" alt="vectorlogo.zone" height="50"
-                width="120">
-              <img src="https://www.vectorlogo.zone/logos/google/google-ar21.svg" alt="vectorlogo.zone" height="50"
-                width="120">
-              <br />
-              <br />
-              <img src="https://www.vectorlogo.zone/logos/mailchimp/mailchimp-ar21.svg" alt="vectorlogo.zone"
-                height="50" width="150">
-              <img src="https://www.hubspot.com/hubfs/HubSpot_Logos/HubSpot-Inversed-Favicon.png" alt="vectorlogo.zone"
-                height="50" width="50">
-            </p>
-          </div>
-
-          <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="lefade-up" data-aos-delay="100"
-            style="background:#fff">
-            <h4 style="text-align:left;color:#09203a">Testing & Security</h4>
-            <p style="text-align:left;">
-              <img src="https://jestjs.io/img/jest-badge.svg" alt="vectorlogo.zone" height="50" width="90">
-              <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-ar21.svg" alt="vectorlogo.zone"
-                height="50" width="120">
-              <img src="https://owasp.org/assets/images/logo.png" alt="vectorlogo.zone" height="50" width="120">
-              <!-- <img
-                src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Helmet.js_Logo.svg/1280px-Helmet.js_Logo.svg.png"
-                alt="vectorlogo.zone" height="50" width="90"> -->
-              <img src="https://jwt.io/img/pic_logo.svg" alt="vectorlogo.zone" height="50" width="50">
-            </p>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- End Skills Section -->
-
-
-
-
-  <!-- Start Links section -->
-  <section id="links" class="services">
-    <div class="container">
-      <div class="section-title">
-        <h2>Resume & Links</h2>
-      </div>
-      <div class="row">
-        <div class="col-md-3 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
-          <a href="https://drive.google.com/file/d/12ADRpsgdHADO7KCB6q8fI152MTTu1LMw/view?usp=sharing" target="_blank">
-            <div class="icon"><i class="icofont-page"></i></div>
-          </a>
-          <h4 class="title"><a
-              href="https://drive.google.com/file/d/1Bho2lGlCUM9bFD5IYdvYLB6NMWks3ow2/view?usp=sharingg"
-              target="_blank">Resume</a></h4>
-          <p class="description" style="color:#fff;">The link contains downloadable resume</p>
-        </div>
-        <div class="col-md-3 mt-4 mt-md-0 icon-box" data-aos="fade-up">
-          <a href="https://github.com/yash-jain-web-developer-mern-developer/dsa-preparation" target="_blank">
-            <div class="icon"><i class="icofont-link"></i></div>
-          </a>
-          <h4 class="title"><a href="https://github.com/yash-jain-web-developer-mern-developer/dsa-preparation"
-              target="_blank">LeetCode Repository</a></h4>
-          <p class="description" style="color:#fff;"> The github repository contains leetcode problems solution in java.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section> <!--End Links Section -->
-
-
-  <!-- Start Contact Section -->
-
-  <section id="contacts" class="contact">
-    <div class="container">
-
-      <div class="section-title">
-        <h2>Contact</h2>
-      </div>
-
-      <div class="row mt-2">
-
-        <div class="col-md-6 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-map"></i>
-            <h3>My Address</h3>
-            <p>Sector 132 </p>
-            <p>Noida ,Uttar Pradesh India</p>
-
-
-          </div>
-        </div>
-
-        <div class="col-md-6 mt-4 mt-md-0 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-share-alt"></i>
-            <h3>Social Profiles</h3>
-            <div class="social-links">
-              <a href="https://www.linkedin.com/in/yashjainwebdevloper/" target="_blank" class="linkedin"><i
-                  class="bx bxl-linkedin"></i></a>
-              <a href="https://github.com/yash-jain-web-developer-mern-developer" target="_blank" class="github"><i
-                  class="bx bxl-github"></i></a>
-              <a href="mailto:yjain2529@gmail.com" target="_blank" class="google"><i class="bx bxl-google"></i></a>
-
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 mt-4 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-envelope"></i>
-            <h3>Email</h3>
-            <p>yjain2529@gmail.com</p>
-          </div>
-        </div>
-        <div class="col-md-6 mt-4 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-phone-call"></i>
-            <h3>Contact</h3>
-            <p>+91 8979841232</p>
-          </div>
-        </div>
-      </div>
-      <!-- <div id="sfczmlqxr5caww28rswrt8849ghbekgnh3j" ></div><script type="text/javascript" src="https://counter1.stat.ovh/private/counter.js?c=zmlqxr5caww28rswrt8849ghbekgnh3j&down=async" async></script><noscript><a href="https://www.freecounterstat.com" title="free web counter"><img src="https://counter1.stat.ovh/private/freecounterstat.php?c=zmlqxr5caww28rswrt8849ghbekgnh3j" border="0" title="free web counter" alt="free web counter" style="visibility: none;"></a></noscript> -->
-    </div>
-  </section>
-
-  <!-- End Contact Section -->
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/jquery/jquery.min.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/waypoints/jquery.waypoints.min.js"></script>
-  <script src="assets/vendor/counterup/counterup.min.js"></script>
-  <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/venobox/venobox.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.min.js"></script>
-  <script type="text/javascript">
-    var typed = new Typed('.typing', {
-      strings: [
-        "Full Stack Web Developer",
-        "AI-Powered App Developer",
-        "React & Node.js Expert",
-        "MERN Stack Specialist",
-        "Django & Python Developer",
-        "E-commerce Platform Builder",
-        "Firebase + WebSocket Integrator",
-        "Real-Time Chat App Developer",
-        "Fintech & SaaS Product Engineer",
-        "Personal Finance App Creator",
-        "Secure API & Backend Architect",
-        "SEO-Optimized Website Developer"
-      ],
-      loop: true,
-      typeSpeed: 50,
-      backSpeed: 40
-    });
-  </script>
-
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
-
+<footer class="footer">
+  <div class="footer-big">Thanks for <em>scrolling</em>.</div>
+  <p>© <span id="year"></span> Yash Jain · Crafted with ❤️ and a lot of <b>chai</b>.</p>
+  <a href="#top" class="btn-light">Back to top ↑</a>
+</footer>
+<div class="toast" id="toast">Copied!</div>
+<script src="script.js"></script>
 </body>
-
 </html>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bfe8c9"/><stop offset="1" stop-color="#a9d6ff"/></linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#fff" fill-opacity=".7"/></pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#dots)"/>
+  <!-- stacked chart layers (isometric) -->
+  <g stroke="#14120f" stroke-width="3" stroke-linejoin="round">
+    <path d="M400 330L620 270L400 210L180 270Z" fill="#b79cf0"/>
+    <path d="M400 275L620 215L400 155L180 215Z" fill="#ffd86b"/>
+    <path d="M400 220L620 160L400 100L180 160Z" fill="#ffffff"/>
+  </g>
+  <!-- chart details on top layer -->
+  <g fill="none" stroke="#5b86c7" stroke-width="2.5" stroke-linecap="round">
+    <path d="M300 165C340 140 380 150 400 140C430 125 480 145 510 150"/>
+    <path d="M280 175C330 158 390 172 420 160C460 146 500 165 530 160" stroke-opacity=".6"/>
+  </g>
+  <g fill="#ff8a65"><circle cx="395" cy="143" r="6"/><circle cx="470" cy="148" r="6"/></g>
+  <!-- engine cog -->
+  <g transform="translate(400 390)">
+    <circle r="46" fill="#14120f"/>
+    <g fill="#14120f"><rect x="-8" y="-62" width="16" height="20" rx="3"/><rect x="-8" y="42" width="16" height="20" rx="3"/><rect x="-62" y="-8" width="20" height="16" rx="3"/><rect x="42" y="-8" width="20" height="16" rx="3"/>
+    <rect x="-8" y="-62" width="16" height="20" rx="3" transform="rotate(45)"/><rect x="-8" y="42" width="16" height="20" rx="3" transform="rotate(45)"/><rect x="-62" y="-8" width="20" height="16" rx="3" transform="rotate(45)"/><rect x="42" y="-8" width="20" height="16" rx="3" transform="rotate(45)"/></g>
+    <circle r="20" fill="#bfe8c9"/><circle r="8" fill="#14120f"/>
+  </g>
+  <!-- connectors -->
+  <g stroke="#14120f" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" fill="none">
+    <path d="M400 330V342"/><path d="M180 270C120 300 140 380 340 395"/><path d="M620 270C680 300 660 380 460 395"/>
+  </g>
+  <!-- labels -->
+  <g font-size="17" font-weight="700" fill="#14120f">
+    <rect x="40" y="60" width="150" height="40" rx="20" fill="#fff"/><text x="115" y="86" text-anchor="middle">Chart data</text>
+    <rect x="610" y="60" width="150" height="40" rx="20" fill="#fff"/><text x="685" y="86" text-anchor="middle">Product</text>
+    <rect x="325" y="445" width="150" height="36" rx="18" fill="#fff"/><text x="400" y="469" text-anchor="middle">Engine</text>
+  </g>
+  <g stroke="#14120f" stroke-width="3" stroke-linecap="round" fill="none"><path d="M190 80H225"/><path d="M575 80H610"/><path d="M570 80l8-6M570 80l8 6" /></g>
+</svg>
