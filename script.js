@@ -413,12 +413,23 @@ $("#year").textContent = new Date().getFullYear();
    NOTE: direct sending works on a normal host (e.g. GitHub Pages), not inside the claude.ai viewer. */
 const FORM_ENDPOINT = "https://formspree.io/f/mqpbpvdr";
 
+/* Paste your booking page (Calendly, Cal.com, Google Calendar...) here and a "Book a call" button appears. */
+const BOOKING_URL = "";
+$$("[data-book]").forEach(a => { if (BOOKING_URL) { a.href = BOOKING_URL; a.target = "_blank"; a.rel = "noopener"; a.hidden = false; } });
+
+/* buttons marked data-type pre-select that project type in the form */
+document.addEventListener("click", e => {
+  const a = e.target.closest("[data-type]"); if (!a) return;
+  const s = $("#form [name=type]"); if (s) s.value = a.dataset.type;
+});
+
 $("#form").addEventListener("submit", async e => {
   e.preventDefault();
   const form = e.target, f = new FormData(form), btn = form.querySelector("button[type=submit]");
   if (f.get("website")) return; // honeypot: bots fill this hidden field
   const subject = "Project enquiry: " + f.get("type") + " (" + f.get("name") + ")";
-  const body = `Project type: ${f.get("type")}\n\n${f.get("msg")}\n\n— ${f.get("name")} (${f.get("email")})`;
+  const extra = [f.get("budget") && `Budget: ${f.get("budget")}`, f.get("timeline") && `Timeline: ${f.get("timeline")}`].filter(Boolean).join("\n");
+  const body = `Project type: ${f.get("type")}${extra ? "\n" + extra : ""}\n\n${f.get("msg")}\n\n— ${f.get("name")} (${f.get("email")})`;
 
   const fallback = () => {
     const draft = `To: yjain2529@gmail.com\nSubject: ${subject}\n\n${body}`;
@@ -432,7 +443,7 @@ $("#form").addEventListener("submit", async e => {
   try {
     const r = await fetch(FORM_ENDPOINT, {
       method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" },
-      body: JSON.stringify({ name: f.get("name"), email: f.get("email"), _replyto: f.get("email"), _subject: subject, project_type: f.get("type"), message: f.get("msg") })
+      body: JSON.stringify({ name: f.get("name"), email: f.get("email"), _replyto: f.get("email"), _subject: subject, project_type: f.get("type"), budget: f.get("budget") || "not given", timeline: f.get("timeline") || "not given", message: f.get("msg") })
     });
     if (!r.ok) throw new Error("bad status " + r.status);
     form.reset(); toast("Thanks! Your enquiry is on its way. I'll reply soon.");
