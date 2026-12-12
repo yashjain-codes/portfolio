@@ -141,6 +141,10 @@ main,.footer,.topbar{position:relative;z-index:1}
 .arrows button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:1.1rem;transition:.2s}
 .arrows button:hover:not(:disabled){background:var(--ink);color:var(--bg);border-color:var(--ink);transform:scale(1.08)}
 .arrows button:disabled{opacity:.35;cursor:default}
+.arrows .play{font-size:.7rem;letter-spacing:-.1em;position:relative}
+.arrows .play.paused{background:var(--ink);color:var(--bg);border-color:var(--ink);letter-spacing:0}
+.arrows .play.running::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid transparent;border-top-color:var(--accent);animation:spin 4.2s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
 .view-toggle{padding:11px 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-weight:500;font-size:.9rem;white-space:nowrap;transition:.2s}
 .view-toggle:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .showbar.is-grid .bar,.showbar.is-grid .arrows{display:none}

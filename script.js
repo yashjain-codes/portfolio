@@ -216,6 +216,35 @@ update();
 $$(".thumb img").forEach(i => i.addEventListener("load", queueUpdate));
 document.fonts && document.fonts.ready.then(queueUpdate);
 
+/* ---------- autoplay ---------- */
+const AUTO_MS = 4200, HOLD_MS = 7000;
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let auto = !reduced, hovering = false, inView = false, holdUntil = 0;
+const playBtn = $("#play");
+function paintPlay() {
+  playBtn.innerHTML = auto ? "&#10074;&#10074;" : "&#9654;";
+  playBtn.classList.toggle("paused", !auto);
+  playBtn.classList.toggle("running", auto);
+  const l = auto ? "Pause autoplay" : "Play autoplay";
+  playBtn.setAttribute("aria-label", l); playBtn.title = l; playBtn.setAttribute("aria-pressed", auto);
+}
+const hold = () => { holdUntil = Date.now() + HOLD_MS; };
+playBtn.addEventListener("click", () => { auto = !auto; holdUntil = 0; paintPlay(); });
+["pointerdown", "touchstart", "wheel", "keydown"].forEach(ev => track.addEventListener(ev, hold, { passive: true }));
+["#prev", "#next"].forEach(s => $(s).addEventListener("click", hold));
+[track, $("#showbar")].forEach(el => {
+  el.addEventListener("mouseenter", () => hovering = true);
+  el.addEventListener("mouseleave", () => hovering = false);
+});
+new IntersectionObserver(([e]) => inView = e.isIntersecting, { threshold: .35 }).observe(track);
+setInterval(() => {
+  if (!auto || hovering || !inView || document.hidden || pressed || dragging || Date.now() < holdUntil) return;
+  if (track.classList.contains("grid") || track.matches(":focus-visible") || track.querySelector(":focus-visible")) return;
+  if ($("#next").disabled) track.scrollTo({ left: 0, behavior: "smooth" });
+  else track.scrollBy({ left: step(), behavior: "smooth" });
+}, AUTO_MS);
+paintPlay();
+
 /* 3D tilt on project cards */
 $$(".proj").forEach(c => {
   c.addEventListener("mousemove", e => {
