@@ -228,21 +228,36 @@ function paintPlay() {
   const l = auto ? "Pause autoplay" : "Play autoplay";
   playBtn.setAttribute("aria-label", l); playBtn.title = l; playBtn.setAttribute("aria-pressed", auto);
 }
-const hold = () => { holdUntil = Date.now() + HOLD_MS; };
-playBtn.addEventListener("click", () => { auto = !auto; holdUntil = 0; paintPlay(); });
+const hold = () => { holdUntil = Date.now() + HOLD_MS; elapsed = 0; };
+playBtn.addEventListener("click", () => { auto = !auto; holdUntil = 0; elapsed = 0; paintPlay(); });
 ["pointerdown", "touchstart", "wheel", "keydown"].forEach(ev => track.addEventListener(ev, hold, { passive: true }));
 ["#prev", "#next"].forEach(s => $(s).addEventListener("click", hold));
+/* hover only counts for a real mouse; a tap on touch screens must never leave autoplay stuck */
 [track, $("#showbar")].forEach(el => {
-  el.addEventListener("mouseenter", () => hovering = true);
-  el.addEventListener("mouseleave", () => hovering = false);
+  el.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") hovering = true; });
+  el.addEventListener("pointerleave", () => hovering = false);
 });
-new IntersectionObserver(([e]) => inView = e.isIntersecting, { threshold: .35 }).observe(track);
+new IntersectionObserver(([e]) => inView = e.isIntersecting, { threshold: .15 }).observe(track);
+
+/* advance to the exact next card (avoids fighting the browser's scroll snapping) */
+function advance() {
+  if ($("#next").disabled) return track.scrollTo({ left: 0, behavior: "smooth" });
+  const e = edge(), next = visibleCards().find(c => c.offsetLeft - e > track.scrollLeft + 8);
+  if (next) track.scrollTo({ left: Math.min(next.offsetLeft - e, track.scrollWidth - track.clientWidth), behavior: "smooth" });
+}
+function restartRing() { playBtn.classList.toggle("running", false); void playBtn.offsetWidth; playBtn.classList.toggle("running", auto); }
+
+/* timer counts only while nothing is blocking it, so the ring and the movement stay in sync */
+let elapsed = 0, wasBlocked = true;
 setInterval(() => {
-  if (!auto || hovering || !inView || document.hidden || pressed || dragging || Date.now() < holdUntil) return;
-  if (track.classList.contains("grid") || track.matches(":focus-visible") || track.querySelector(":focus-visible")) return;
-  if ($("#next").disabled) track.scrollTo({ left: 0, behavior: "smooth" });
-  else track.scrollBy({ left: step(), behavior: "smooth" });
-}, AUTO_MS);
+  const blocked = !auto || hovering || !inView || document.hidden || pressed || dragging || Date.now() < holdUntil
+    || track.classList.contains("grid") || track.matches(":focus-visible") || !!track.querySelector(":focus-visible");
+  playBtn.classList.toggle("holding", auto && blocked);
+  if (blocked) { wasBlocked = true; return; }
+  if (wasBlocked) { wasBlocked = false; elapsed = 0; restartRing(); return; }
+  elapsed += 100;
+  if (elapsed >= AUTO_MS) { elapsed = 0; advance(); restartRing(); }
+}, 100);
 paintPlay();
 
 /* 3D tilt on project cards */
